@@ -52,7 +52,7 @@
 - [ ] partition
 - [ ] range
 - [ ] rankBy
-- [ ] reduce
+- [x] reduce
 - [ ] reverse
 - [ ] sample
 - [ ] shuffle
@@ -138,7 +138,7 @@
 - [ ] randomBigInt
 - [ ] randomInteger
 - [ ] round
-- [ ] subtract
+- [x] subtract
 - [ ] sum
 
 ### Object

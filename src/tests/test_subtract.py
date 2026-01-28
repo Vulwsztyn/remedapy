@@ -6,7 +6,7 @@ class TestSubtract:
         # R.subtract(value, subtrahend);
         assert R.subtract(10, 5) == 5
         assert R.subtract(10, -5) == 15
-        # assert R.reduce([1, 2, 3, 4], R.subtract, 20) == 10
+        assert R.reduce([1, 2, 3, 4], R.subtract, 20) == 10
 
     def test_data_last(self):
         # R.subtract(subtrahend)(value);
