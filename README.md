@@ -12,7 +12,7 @@
 ### Array
 
 - [x] allPass
-- [ ] anyPass
+- [x] anyPass
 - [ ] chunk
 - [ ] concat
 - [ ] countBy
