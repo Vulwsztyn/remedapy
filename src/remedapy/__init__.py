@@ -7,4 +7,4 @@ from .pipe import pipe
 from .reduce import reduce
 from .subtract import subtract
 
-__all__ = ['add', 'multiply', 'pipe', 'map', 'all_pass', 'any_pass', 'subtract', 'reduce']
+__all__ = ['add', 'all_pass', 'any_pass', 'map', 'multiply', 'pipe', 'reduce', 'subtract']
