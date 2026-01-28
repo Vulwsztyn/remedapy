@@ -4,14 +4,14 @@
 
 - [ ] docs
 - [ ] ci
-- [ ] int vs flaot tests for math
+- [ ] int vs float tests for math
 - [ ] make map get iterable and return iterable
 
 ## Functions
 
 ### Array
 
-- [ ] allPass
+- [x] allPass
 - [ ] anyPass
 - [ ] chunk
 - [ ] concat
