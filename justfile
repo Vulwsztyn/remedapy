@@ -4,10 +4,10 @@ test:
 build:
     rm -fr dist && uv build
 
-publish: test isort lint build 
+publish: check build 
     uv publish --index testpypi
 
-publish-pypi: test isort lint build
+publish-pypi: check build
     uv publish
 
 format:
@@ -19,5 +19,12 @@ isort *flags:
 lint *flags:
     ruff check src --preview {{flags}}
 
+pyright:
+    basedpyright src
+
 bump:
     uv version --bump patch
+
+fix: format (isort "--fix") (lint "--fix") pyright
+
+check: format isort lint pyright

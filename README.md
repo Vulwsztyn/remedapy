@@ -4,6 +4,8 @@
 
 - [ ] docs
 - [ ] ci
+- [ ] int vs flaot tests for math
+- [ ] make map get iterable and return iterable
 
 ## Functions
 
@@ -131,7 +133,7 @@
 - [ ] floor
 - [ ] mean
 - [ ] median
-- [ ] multiply
+- [x] multiply
 - [ ] product
 - [ ] randomBigInt
 - [ ] randomInteger
