@@ -2,7 +2,6 @@ import inspect
 from collections.abc import Callable, Iterable, Sequence
 from typing import TypeVar, cast, overload
 
-TNum = TypeVar('TNum', int, float)
 T = TypeVar('T')
 R = TypeVar('R')
 

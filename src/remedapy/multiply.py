@@ -2,8 +2,6 @@ from collections.abc import Callable
 from typing import TypeVar, overload
 
 TNum = TypeVar('TNum', int, float)
-T = TypeVar('T')
-R = TypeVar('R')
 
 
 @overload

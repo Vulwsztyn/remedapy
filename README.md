@@ -190,7 +190,3 @@
 - [ ] toUpperCase
 - [ ] truncate
 - [ ] uncapitalize
-
-### Utility
-
-- [ ] stringToPath"
