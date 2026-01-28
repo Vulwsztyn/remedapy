@@ -1,11 +1,14 @@
 test:
     pytest
 
-publish:
-    rm -fr dist && uv build && uv publish --index testpypi
+build:
+    rm -fr dist && uv build
 
-publish-pypi:
-    rm -fr dist && uv build && uv publish
+publish: test isort lint build 
+    uv publish --index testpypi
+
+publish-pypi: test isort lint build
+    uv publish
 
 format:
     ruff format src

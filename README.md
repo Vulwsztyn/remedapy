@@ -1,6 +1,13 @@
 # TODO
 
-## Array
+## Misc
+
+- [ ] docs
+- [ ] ci
+
+## Functions
+
+### Array
 
 - [ ] allPass
 - [ ] anyPass
@@ -71,7 +78,7 @@
 - [ ] zip
 - [ ] zipWith
 
-## Function
+### Function
 
 - [ ] conditional
 - [ ] constant
@@ -87,7 +94,7 @@
 - [ ] purry
 - [ ] when
 
-## Guard
+### Guard
 
 - [ ] hasSubObject
 - [ ] isArray
@@ -115,7 +122,7 @@
 - [ ] isSymbol
 - [ ] isTruthy
 
-## Number
+### Number
 
 - [x] add
 - [ ] ceil
@@ -132,7 +139,7 @@
 - [ ] subtract
 - [ ] sum
 
-## Object
+### Object
 
 - [ ] addProp
 - [ ] clone
@@ -160,12 +167,12 @@
 - [ ] swapProps
 - [ ] values
 
-## Other
+### Other
 
 - [ ] defaultTo
 - [ ] tap
 
-## String
+### String
 
 - [ ] capitalize
 - [ ] endsWith
@@ -182,6 +189,6 @@
 - [ ] truncate
 - [ ] uncapitalize
 
-## Utility
+### Utility
 
 - [ ] stringToPath"
