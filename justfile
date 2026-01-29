@@ -28,3 +28,6 @@ bump:
 fix: format (isort "--fix") (lint "--fix") pyright
 
 check: format isort lint pyright
+
+how_many_more:
+    grep -n "^\s*- \[ \]" README.md | wc -l
