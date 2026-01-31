@@ -1,5 +1,5 @@
 test:
-    pytest
+    uv run pytest
 
 build:
     rm -fr dist && uv build
