@@ -91,7 +91,7 @@
 - [ ] once
 - [ ] partialBind
 - [ ] partialLastBind
-- [ ] pipe
+- [x] pipe
 - [ ] piped
 - [ ] purry
 - [ ] when
@@ -172,7 +172,7 @@
 ### Other
 
 - [x] defaultTo
-- [ ] tap
+- [x] tap
 
 ### String
 

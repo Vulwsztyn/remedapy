@@ -10,6 +10,7 @@ from .only import only
 from .pipe import pipe
 from .reduce import reduce
 from .subtract import subtract
+from .tap import tap
 from .uncapitalise import uncapitalise
 
 __all__ = [
@@ -25,5 +26,6 @@ __all__ = [
     'pipe',
     'reduce',
     'subtract',
+    'tap',
     'uncapitalise',
 ]

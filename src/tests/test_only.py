@@ -1,7 +1,7 @@
 import remedapy as R
 
 
-class TestAdd:
+class TestOnly:
     def test_data_first(self):
         # R.only(array);
         assert R.only([]) is None
