@@ -23,7 +23,7 @@
 - [ ] dropLast
 - [ ] dropLastWhile
 - [ ] dropWhile
-- [ ] filter
+- [x] filter
 - [ ] find
 - [ ] findIndex
 - [ ] findLast

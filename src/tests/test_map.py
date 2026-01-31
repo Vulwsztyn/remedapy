@@ -23,9 +23,4 @@ class TestMap:
         assert list(R.pipe([1, 2, 3], R.map(R.multiply(2)))) == [2, 4, 6]
 
         assert list(R.pipe([0, 0], R.map(R.add(1)))) == [1, 1]
-        assert list(
-            R.pipe(
-                [0, 0],
-                R.map(add_index),
-            ),
-        ) == [0, 1]
+        assert R.pipe([0, 0], R.map(add_index), list) == [0, 1]
