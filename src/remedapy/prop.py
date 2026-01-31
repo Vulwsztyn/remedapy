@@ -1,0 +1,51 @@
+from collections.abc import Callable, Sequence
+from typing import Any, TypeVar, overload
+
+Key = str | int
+T = TypeVar('T')
+
+
+@overload
+def prop(data: dict[Key, T], /, key: Key) -> T | None: ...
+
+
+@overload
+def prop(data: Sequence[T], /, key: int) -> T | None: ...
+
+
+@overload
+def prop(key: str, /) -> Callable[[dict[str, T]], T | None]: ...
+
+
+@overload
+def prop(key: int, /) -> Callable[[Sequence[T]], T | None]: ...
+
+
+@overload
+def prop(data: dict[Key, Any], /, *keys: Key) -> Any | None: ...
+
+
+@overload
+def prop(data: Sequence[Any], /, *keys: int | str) -> Any | None: ...
+
+
+@overload
+def prop(*keys: int | str) -> Any | None: ...
+
+
+def prop_helper(data: Any, /, *keys: int | str) -> Any | None:
+    if len(keys) == 0:
+        return data
+    try:
+        new_data = data[keys[0]]
+    except KeyError:
+        return None
+    except IndexError:
+        return None
+    return prop_helper(new_data, *keys[1:])
+
+
+def prop(data: Any, /, *keys: int | str) -> Any | None:  # pyright: ignore[reportInconsistentOverload]
+    if not isinstance(data, (dict, list, tuple)):
+        return lambda x: prop_helper(x, data, *keys)  # pyright: ignore[reportUnknownVariableType, reportUnknownLambdaType]
+    return prop_helper(data, keys)  # pyright: ignore[reportArgumentType]

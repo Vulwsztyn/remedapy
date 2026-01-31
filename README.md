@@ -92,7 +92,7 @@
 - [ ] partialBind
 - [ ] partialLastBind
 - [x] pipe
-- [ ] piped
+- [x] piped
 - [ ] purry
 - [ ] when
 
@@ -162,7 +162,7 @@
 - [ ] pathOr
 - [ ] pick
 - [ ] pickBy
-- [ ] prop
+- [x] prop
 - [ ] pullObject
 - [ ] set
 - [ ] setPath

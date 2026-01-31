@@ -8,6 +8,8 @@ from .map import map
 from .multiply import multiply
 from .only import only
 from .pipe import pipe
+from .piped import piped
+from .prop import prop
 from .reduce import reduce
 from .subtract import subtract
 from .tap import tap
@@ -24,6 +26,8 @@ __all__ = [
     'multiply',
     'only',
     'pipe',
+    'piped',
+    'prop',
     'reduce',
     'subtract',
     'tap',
