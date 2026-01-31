@@ -6,6 +6,7 @@ from .default_to import default_to
 from .filter import filter
 from .map import map
 from .multiply import multiply
+from .only import only
 from .pipe import pipe
 from .reduce import reduce
 from .subtract import subtract
@@ -20,6 +21,7 @@ __all__ = [
     'filter',
     'map',
     'multiply',
+    'only',
     'pipe',
     'reduce',
     'subtract',

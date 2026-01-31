@@ -48,7 +48,7 @@
 - [ ] meanBy
 - [ ] mergeAll
 - [ ] nthBy
-- [ ] only
+- [x] only
 - [ ] partition
 - [ ] range
 - [ ] rankBy
