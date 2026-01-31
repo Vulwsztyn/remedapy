@@ -171,7 +171,7 @@
 
 ### Other
 
-- [ ] defaultTo
+- [x] defaultTo
 - [ ] tap
 
 ### String

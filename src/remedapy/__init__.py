@@ -2,6 +2,7 @@ from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
 from .capitalise import capitalise
+from .default_to import default_to
 from .filter import filter
 from .map import map
 from .multiply import multiply
@@ -15,6 +16,7 @@ __all__ = [
     'all_pass',
     'any_pass',
     'capitalise',
+    'default_to',
     'filter',
     'map',
     'multiply',
