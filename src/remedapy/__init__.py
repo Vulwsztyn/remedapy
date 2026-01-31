@@ -1,11 +1,25 @@
 from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
+from .capitalise import capitalise
 from .filter import filter
 from .map import map
 from .multiply import multiply
 from .pipe import pipe
 from .reduce import reduce
 from .subtract import subtract
+from .uncapitalise import uncapitalise
 
-__all__ = ['add', 'all_pass', 'any_pass', 'filter', 'map', 'multiply', 'pipe', 'reduce', 'subtract']
+__all__ = [
+    'add',
+    'all_pass',
+    'any_pass',
+    'capitalise',
+    'filter',
+    'map',
+    'multiply',
+    'pipe',
+    'reduce',
+    'subtract',
+    'uncapitalise',
+]

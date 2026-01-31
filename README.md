@@ -176,7 +176,7 @@
 
 ### String
 
-- [ ] capitalize
+- [x] capitalize
 - [ ] endsWith
 - [ ] randomString
 - [ ] sliceString
@@ -189,4 +189,4 @@
 - [ ] toTitleCase
 - [ ] toUpperCase
 - [ ] truncate
-- [ ] uncapitalize
+- [x] uncapitalize
