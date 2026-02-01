@@ -16,16 +16,16 @@
 - [ ] chunk
 - [ ] concat
 - [ ] countBy
-- [ ] difference
-- [ ] differenceWith
+- [x] difference
+- [x] differenceWith
 - [ ] drop
 - [ ] dropFirstBy
 - [ ] dropLast
 - [ ] dropLastWhile
 - [ ] dropWhile
 - [x] filter
-- [ ] find
-- [ ] findIndex
+- [x] find
+- [x] findIndex
 - [ ] findLast
 - [ ] findLastIndex
 - [ ] first
@@ -63,7 +63,7 @@
 - [ ] sortedIndexWith
 - [ ] sortedLastIndex
 - [ ] sortedLastIndexBy
-- [ ] splice
+- [x] splice
 - [ ] splitAt
 - [ ] splitWhen
 - [ ] sumBy
