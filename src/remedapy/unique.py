@@ -16,4 +16,8 @@ def unique() -> Callable[[Iterable[T]], Iterable[T]]: ...
 
 @make_data_last
 def unique(it: Iterable[T], /) -> Iterable[T]:
-    yield from dict.fromkeys(it)
+    seen = set[T]()
+    for x in it:
+        if x not in seen:
+            seen.add(x)
+            yield x

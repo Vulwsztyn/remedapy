@@ -1,14 +1,5 @@
-from typing import Any
-
 import remedapy as R
-
-
-class Spy:
-    def __init__(self):
-        self.calls: list[tuple[Any, ...]] = []
-
-    def __call__(self, *args: Any):
-        self.calls.append(args)
+from tests.util import Spy
 
 
 class TestTap:
