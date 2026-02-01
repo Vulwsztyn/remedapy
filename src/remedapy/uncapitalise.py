@@ -1,6 +1,8 @@
 from collections.abc import Callable
 from typing import overload
 
+from remedapy.decorator import make_data_last
+
 
 @overload
 def uncapitalise(s: str, /) -> str: ...
@@ -10,9 +12,8 @@ def uncapitalise(s: str, /) -> str: ...
 def uncapitalise() -> Callable[[str], str]: ...
 
 
-def uncapitalise(s: str | None = None) -> str | Callable[[str], str]:
-    if s is None:
-        return uncapitalise
+@make_data_last
+def uncapitalise(s: str, /) -> str:
     if not s:
         return s
     return f'{s[0].lower()}{s[1:]}'
