@@ -19,6 +19,7 @@ from .splice import splice
 from .subtract import subtract
 from .tap import tap
 from .uncapitalise import uncapitalise
+from .unique import unique
 
 __all__ = [
     'add',
@@ -41,5 +42,6 @@ __all__ = [
     'splice',
     'subtract',
     'tap',
+    'unique',
     'uncapitalise',
 ]

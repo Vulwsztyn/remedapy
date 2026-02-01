@@ -74,7 +74,7 @@
 - [ ] takeLastWhile
 - [ ] takeWhile
 - [ ] times
-- [ ] unique
+- [x] unique
 - [ ] uniqueBy
 - [ ] uniqueWith
 - [ ] zip
