@@ -17,6 +17,7 @@ from .prop import prop
 from .reduce import reduce
 from .splice import splice
 from .subtract import subtract
+from .take import take
 from .tap import tap
 from .uncapitalise import uncapitalise
 from .unique import unique
@@ -41,6 +42,7 @@ __all__ = [
     'reduce',
     'splice',
     'subtract',
+    'take',
     'tap',
     'unique',
     'uncapitalise',
