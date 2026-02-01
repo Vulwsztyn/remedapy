@@ -14,6 +14,7 @@ from .only import only
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
+from .range import range
 from .reduce import reduce
 from .splice import splice
 from .subtract import subtract
@@ -39,6 +40,7 @@ __all__ = [
     'pipe',
     'piped',
     'prop',
+    'range',
     'reduce',
     'splice',
     'subtract',

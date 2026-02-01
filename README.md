@@ -50,7 +50,7 @@
 - [ ] nthBy
 - [x] only
 - [ ] partition
-- [ ] range
+- [x] range
 - [ ] rankBy
 - [x] reduce
 - [ ] reverse
