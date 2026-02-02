@@ -41,7 +41,7 @@
 - [ ] intersectionWith
 - [ ] join
 - [x] last
-- [ ] length
+- [x] length
 - [x] map
 - [x] mapToObj
 - [x] mapWithFeedback
