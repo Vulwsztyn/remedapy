@@ -6,6 +6,7 @@
 - [ ] ci
 - [ ] int vs float tests for math
 - [ ] make map get iterable and return iterable
+- [ ] gt gte lt lte
 
 ## Functions
 
@@ -87,7 +88,7 @@
 - [ ] debounce
 - [ ] doNothing
 - [ ] funnel
-- [ ] identity
+- [x] identity
 - [ ] once
 - [ ] partialBind
 - [ ] partialLastBind
