@@ -2,6 +2,7 @@ from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
 from .capitalise import capitalise
+from .concat import concat
 from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
@@ -33,6 +34,7 @@ __all__ = [
     'all_pass',
     'any_pass',
     'capitalise',
+    'concat',
     'default_to',
     'difference',
     'difference_with',
