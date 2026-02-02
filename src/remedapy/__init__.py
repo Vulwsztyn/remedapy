@@ -3,9 +3,12 @@ from .all_pass import all_pass
 from .any_pass import any_pass
 from .capitalise import capitalise
 from .concat import concat
+from .constant import constant
 from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
+from .drop import drop
+from .drop_while import drop_while
 from .ends_with import ends_with
 from .entries import entries
 from .filter import filter
@@ -20,10 +23,12 @@ from .invert import invert
 from .keys import keys
 from .last import last
 from .length import length
+from .lt import lt
 from .map import map
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
 from .multiply import multiply
+from .neq import neq
 from .only import only
 from .pipe import pipe
 from .piped import piped
@@ -35,6 +40,7 @@ from .splice import splice
 from .starts_with import starts_with
 from .subtract import subtract
 from .take import take
+from .take_while import take_while
 from .tap import tap
 from .to_lower_case import to_lower_case
 from .to_upper_case import to_upper_case
@@ -48,9 +54,12 @@ __all__ = [
     'any_pass',
     'capitalise',
     'concat',
+    'constant',
     'default_to',
     'difference',
     'difference_with',
+    'drop',
+    'drop_while',
     'ends_with',
     'entries',
     'filter',
@@ -63,8 +72,10 @@ __all__ = [
     'identity',
     'invert',
     'keys',
+    'neq',
     'last',
     'length',
+    'lt',
     'map',
     'map_to_obj',
     'map_with_feedback',
@@ -80,6 +91,7 @@ __all__ = [
     'starts_with',
     'subtract',
     'take',
+    'take_while',
     'tap',
     'to_lower_case',
     'to_upper_case',

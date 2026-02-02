@@ -9,6 +9,10 @@ R = TypeVar('R')
 
 
 @overload
+def map(data: Iterable[T], callbackfn: Callable[[], R], /) -> Iterable[R]: ...
+
+
+@overload
 def map(data: Iterable[T], callbackfn: Callable[[T], R], /) -> Iterable[R]: ...
 
 
@@ -21,26 +25,24 @@ def map(data: Iterable[T], callbackfn: Callable[[T, int, Sequence[T]], R], /) ->
 
 
 @overload
-def map(callbackfn: Callable[[T], R], /) -> Callable[[Iterable[T]], Iterable[R]]: ...
-
-
-@overload
-def map(callbackfn: Callable[[T, int], R], /) -> Callable[[Iterable[T]], Iterable[R]]: ...
-
-
-@overload
-def map(callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Callable[[Iterable[T]], Iterable[R]]: ...
+def map(
+    callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
+    /,
+) -> Callable[[Iterable[T]], Iterable[R]]: ...
 
 
 @make_data_last
 def map(
     data: Iterable[T],
-    callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
+    callbackfn: Callable[[], R] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     /,
 ) -> Iterable[R]:
     sig = inspect.signature(callbackfn)
     num_params = len(sig.parameters)
     match num_params:
+        case 0:
+            callbackfn = cast(Callable[[], R], callbackfn)
+            return (callbackfn() for _ in data)
         case 1:
             callbackfn = cast(Callable[[T], R], callbackfn)
             return (callbackfn(item) for item in data)

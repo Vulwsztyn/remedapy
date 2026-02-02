@@ -19,11 +19,11 @@
 - [ ] countBy
 - [x] difference
 - [x] differenceWith
-- [ ] drop
+- [x] drop
 - [ ] dropFirstBy
 - [ ] dropLast
 - [ ] dropLastWhile
-- [ ] dropWhile
+- [x] dropWhile
 - [x] filter
 - [x] find
 - [x] findIndex
@@ -73,7 +73,7 @@
 - [ ] takeFirstBy
 - [ ] takeLast
 - [ ] takeLastWhile
-- [ ] takeWhile
+- [x] takeWhile
 - [ ] times
 - [x] unique
 - [ ] uniqueBy
@@ -84,7 +84,7 @@
 ### Function
 
 - [ ] conditional
-- [ ] constant
+- [x] constant
 - [ ] debounce
 - [ ] doNothing
 - [ ] funnel
