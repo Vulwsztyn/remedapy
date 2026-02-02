@@ -11,6 +11,7 @@ from .filter import filter
 from .find import find
 from .find_index import find_index
 from .first import first
+from .last import last
 from .map import map
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
@@ -46,6 +47,7 @@ __all__ = [
     'find',
     'find_index',
     'first',
+    'last',
     'map',
     'map_to_obj',
     'map_with_feedback',

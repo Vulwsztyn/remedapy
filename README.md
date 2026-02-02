@@ -40,7 +40,7 @@
 - [ ] intersection
 - [ ] intersectionWith
 - [ ] join
-- [ ] last
+- [x] last
 - [ ] length
 - [x] map
 - [x] mapToObj

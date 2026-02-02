@@ -42,8 +42,8 @@ for what in whats:
         data_last_tags = next(x for x in block_tags if any(y['tag'] == '@dataLast' for y in x))
         data_first_example = next(x for x in data_first_tags if x['tag'] == '@example')
         data_last_example = next(x for x in data_last_tags if x['tag'] == '@example')
-        data_first= [x.strip().replace('; // => ', ' == ').replace('; // ', ' == ').replace('; //=> ', ' == ').replace(' // ', ' == ').replace(camel_case_name, what) for x in data_first_example['content'][0]['text'].split("\n") if '```' not in x]
-        data_last= [x.strip().replace('; // => ', ' == ').replace('; // ', ' == ').replace('; //=> ', ' == ').replace(' // ', ' == ').replace(camel_case_name, what) for x in data_last_example['content'][0]['text'].split("\n") if '```' not in x]
+        data_first= [x.strip().replace('; // => ', ' == ').replace(' // => ', ' == ').replace('; // ', ' == ').replace('; //=> ', ' == ').replace(' // ', ' == ').replace(camel_case_name, what) for x in data_first_example['content'][0]['text'].split("\n") if '```' not in x]
+        data_last= [x.strip().replace('; // => ', ' == ').replace(' // => ', ' == ').replace('; // ', ' == ').replace('; //=> ', ' == ').replace(' // ', ' == ').replace(camel_case_name, what) for x in data_last_example['content'][0]['text'].split("\n") if '```' not in x]
         data_first_signature_block = next(x for x in data_first_tags if x['tag'] == '@signature')
         data_last_signature_block = next(x for x in data_last_tags if x['tag'] == '@signature')
         data_first_signature = data_first_signature_block['content'][0]['text'].strip().replace(camel_case_name, what)
