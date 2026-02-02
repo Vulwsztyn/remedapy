@@ -14,6 +14,8 @@ from .find_index import find_index
 from .first import first
 from .from_entries import from_entries
 from .from_keys import from_keys
+from .invert import invert
+from .keys import keys
 from .last import last
 from .length import length
 from .map import map
@@ -36,6 +38,7 @@ from .to_lower_case import to_lower_case
 from .to_upper_case import to_upper_case
 from .uncapitalise import uncapitalise
 from .unique import unique
+from .values import values
 
 __all__ = [
     'add',
@@ -54,6 +57,8 @@ __all__ = [
     'first',
     'from_entries',
     'from_keys',
+    'invert',
+    'keys',
     'last',
     'length',
     'map',
@@ -76,4 +81,5 @@ __all__ = [
     'to_upper_case',
     'uncapitalise',
     'unique',
+    'values',
 ]

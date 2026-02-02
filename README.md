@@ -149,9 +149,9 @@
 - [ ] evolve
 - [ ] forEachObj
 - [x] fromEntries
-- [ ] fromKeys
-- [ ] invert
-- [ ] keys
+- [x] fromKeys
+- [x] invert
+- [x] keys
 - [ ] mapKeys
 - [ ] mapValues
 - [ ] merge
@@ -167,7 +167,7 @@
 - [ ] set
 - [ ] setPath
 - [ ] swapProps
-- [ ] values
+- [x] values
 
 ### Other
 
