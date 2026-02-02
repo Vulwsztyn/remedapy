@@ -14,6 +14,7 @@ from .find_index import find_index
 from .first import first
 from .from_entries import from_entries
 from .from_keys import from_keys
+from .gt import gt
 from .identity import identity
 from .invert import invert
 from .keys import keys
@@ -58,6 +59,7 @@ __all__ = [
     'first',
     'from_entries',
     'from_keys',
+    'gt',
     'identity',
     'invert',
     'keys',
