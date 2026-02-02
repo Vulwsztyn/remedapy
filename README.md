@@ -145,10 +145,10 @@
 
 - [ ] addProp
 - [ ] clone
-- [ ] entries
+- [x] entries
 - [ ] evolve
 - [ ] forEachObj
-- [ ] fromEntries
+- [x] fromEntries
 - [ ] fromKeys
 - [ ] invert
 - [ ] keys

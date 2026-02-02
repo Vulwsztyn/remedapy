@@ -7,10 +7,12 @@ from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
 from .ends_with import ends_with
+from .entries import entries
 from .filter import filter
 from .find import find
 from .find_index import find_index
 from .first import first
+from .from_entries import from_entries
 from .from_keys import from_keys
 from .last import last
 from .length import length
@@ -45,10 +47,12 @@ __all__ = [
     'difference',
     'difference_with',
     'ends_with',
+    'entries',
     'filter',
     'find',
     'find_index',
     'first',
+    'from_entries',
     'from_keys',
     'last',
     'length',
