@@ -38,7 +38,6 @@ def map(
     callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     /,
 ) -> Iterable[R]:
-    data = cast(list[T], data)
     sig = inspect.signature(callbackfn)
     num_params = len(sig.parameters)
     match num_params:
