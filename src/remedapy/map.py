@@ -2,6 +2,8 @@ import inspect
 from collections.abc import Callable, Iterable, Sequence
 from typing import TypeVar, cast, overload
 
+from remedapy.decorator import make_data_last
+
 T = TypeVar('T')
 R = TypeVar('R')
 
@@ -30,18 +32,12 @@ def map(callbackfn: Callable[[T, int], R], /) -> Callable[[Iterable[T]], Iterabl
 def map(callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Callable[[Iterable[T]], Iterable[R]]: ...
 
 
+@make_data_last
 def map(
-    data: Iterable[T] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
-    callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R] | None = None,
+    data: Iterable[T],
+    callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     /,
-) -> Iterable[R] | Callable[[Iterable[T]], Iterable[R]]:
-    if callbackfn is None:
-        callbackfn = cast(Callable[[T], R], data)
-
-        def inner(data: Iterable[T], /) -> Iterable[R]:
-            return map(data, callbackfn)
-
-        return inner
+) -> Iterable[R]:
     data = cast(list[T], data)
     sig = inspect.signature(callbackfn)
     num_params = len(sig.parameters)
