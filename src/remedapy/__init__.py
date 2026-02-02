@@ -5,6 +5,7 @@ from .capitalise import capitalise
 from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
+from .ends_with import ends_with
 from .filter import filter
 from .find import find
 from .find_index import find_index
@@ -14,12 +15,16 @@ from .only import only
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
+from .random_string import random_string
 from .range import range
 from .reduce import reduce
 from .splice import splice
+from .starts_with import starts_with
 from .subtract import subtract
 from .take import take
 from .tap import tap
+from .to_lower_case import to_lower_case
+from .to_upper_case import to_upper_case
 from .uncapitalise import uncapitalise
 from .unique import unique
 
@@ -31,6 +36,7 @@ __all__ = [
     'default_to',
     'difference',
     'difference_with',
+    'ends_with',
     'filter',
     'find',
     'find_index',
@@ -40,12 +46,16 @@ __all__ = [
     'pipe',
     'piped',
     'prop',
+    'random_string',
     'range',
     'reduce',
     'splice',
+    'starts_with',
     'subtract',
     'take',
     'tap',
-    'unique',
+    'to_lower_case',
+    'to_upper_case',
     'uncapitalise',
+    'unique',
 ]

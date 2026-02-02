@@ -10,6 +10,7 @@ class TestFind:
         # R.find_index(data, predicate);
         result = R.find_index([1, 3, 4, 6], is_even)
         assert result == 2
+        assert R.find_index([], is_even) == -1
 
     def test_data_last(self):
         # R.find_index(predicate)(data);
@@ -19,3 +20,5 @@ class TestFind:
             fn,
         )
         assert result == 2
+        x: list[int] = []
+        assert R.pipe(x, fn) == -1

@@ -5,3 +5,5 @@
 dist/
 .pytest_cache/
 .ruff_cache/
+typedoc-output.json
+.coverage

@@ -12,7 +12,10 @@ dependencies = []
 [dependency-groups]
 dev = [
     "basedpyright>=1.37.2",
+    "chevron>=0.14.0",
     "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+    "pytest-xdist>=3.8.0",
     "ruff>=0.14.14",
 ]
 

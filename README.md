@@ -177,16 +177,16 @@
 ### String
 
 - [x] capitalize
-- [ ] endsWith
-- [ ] randomString
+- [x] endsWith
+- [x] randomString
 - [ ] sliceString
 - [ ] split
-- [ ] startsWith
+- [x] startsWith
 - [ ] toCamelCase
 - [ ] toKebabCase
-- [ ] toLowerCase
+- [x] toLowerCase
 - [ ] toSnakeCase
 - [ ] toTitleCase
-- [ ] toUpperCase
+- [x] toUpperCase
 - [ ] truncate
 - [x] uncapitalize

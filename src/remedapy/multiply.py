@@ -1,6 +1,8 @@
 from collections.abc import Callable
 from typing import TypeVar, overload
 
+from remedapy.decorator import make_data_last
+
 TNum = TypeVar('TNum', int, float)
 
 
@@ -18,12 +20,12 @@ def multiply(a: int, b: TNum, /) -> TNum: ...
 
 @overload
 def multiply(a: TNum, b: int, /) -> TNum: ...
-# rename to value, multiplyend
+
+
+@make_data_last
 def multiply(
     a: int | float,
-    b: int | float | None = None,
+    b: int | float,
     /,
 ) -> int | float | Callable[[int | float], int | float] | Callable[[TNum], TNum]:
-    if b is None:
-        return lambda b: a * b
     return a * b
