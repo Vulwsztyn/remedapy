@@ -28,7 +28,7 @@
 - [x] findIndex
 - [ ] findLast
 - [ ] findLastIndex
-- [ ] first
+- [x] first
 - [ ] firstBy
 - [ ] flat
 - [ ] flatMap
