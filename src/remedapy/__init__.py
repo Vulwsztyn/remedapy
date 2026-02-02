@@ -11,6 +11,7 @@ from .filter import filter
 from .find import find
 from .find_index import find_index
 from .map import map
+from .map_to_obj import map_to_obj
 from .multiply import multiply
 from .only import only
 from .pipe import pipe
@@ -43,6 +44,7 @@ __all__ = [
     'find',
     'find_index',
     'map',
+    'map_to_obj',
     'multiply',
     'only',
     'pipe',
