@@ -43,8 +43,8 @@
 - [ ] last
 - [ ] length
 - [x] map
-- [ ] mapToObj
-- [ ] mapWithFeedback
+- [x] mapToObj
+- [x] mapWithFeedback
 - [ ] meanBy
 - [ ] mergeAll
 - [ ] nthBy
