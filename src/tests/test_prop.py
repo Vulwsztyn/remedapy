@@ -13,3 +13,7 @@ class TestProp:
         assert R.pipe({'foo': {'bar': 'baz'}}, R.prop('foo')) == {'bar': 'baz'}
         assert R.pipe({'foo': {'bar': 'baz'}}, R.prop('foo', 'bar')) == 'baz'
         assert R.pipe(['cat', 'dog'], R.prop(1)) == 'dog'
+
+    def test_error(self):
+        assert R.prop([1], 1) is None
+        assert R.prop({'a': 3}, 'b') is None

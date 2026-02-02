@@ -15,7 +15,7 @@ def map(data: Iterable[T], callbackfn: Callable[[T, int], R], /) -> Iterable[R]:
 
 
 @overload
-def map(data: Sequence[T], callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Iterable[R]: ...
+def map(data: Iterable[T], callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Iterable[R]: ...
 
 
 @overload
@@ -27,14 +27,14 @@ def map(callbackfn: Callable[[T, int], R], /) -> Callable[[Iterable[T]], Iterabl
 
 
 @overload
-def map(callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Callable[[Sequence[T]], Iterable[R]]: ...
+def map(callbackfn: Callable[[T, int, Sequence[T]], R], /) -> Callable[[Iterable[T]], Iterable[R]]: ...
 
 
 def map(
     data: Iterable[T] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R] | None = None,
     /,
-) -> Iterable[R] | Callable[[Iterable[T]], Iterable[R]] | Callable[[Sequence[T]], Iterable[R]]:
+) -> Iterable[R] | Callable[[Iterable[T]], Iterable[R]]:
     if callbackfn is None:
         callbackfn = cast(Callable[[T], R], data)
 
@@ -53,7 +53,8 @@ def map(
             callbackfn = cast(Callable[[T, int], R], callbackfn)
             return (callbackfn(item, index) for index, item in enumerate(data))
         case 3:
-            callbackfn = cast(Callable[[T, int, Sequence[T]], R], callbackfn)
-            return (callbackfn(item, index, data) for index, item in enumerate(data))
-        case _:
+            callbackfn = cast(Callable[[T, int, Iterable[T]], R], callbackfn)
+            data_list = list(data)
+            return (callbackfn(item, index, data_list) for index, item in enumerate(data_list))
+        case _:  # pragma: no cover
             raise ValueError(f'Unsupported number of parameters: {num_params}')

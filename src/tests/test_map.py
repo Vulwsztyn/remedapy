@@ -24,3 +24,7 @@ class TestMap:
 
         assert list(R.pipe([0, 0], R.map(R.add(1)))) == [1, 1]
         assert R.pipe([0, 0], R.map(add_index), list) == [0, 1]
+
+    def test_more_params(self):
+        assert list(R.map([1, 2, 3], lambda x, y: x + y)) == [1, 3, 5]
+        assert list(R.map([1, 2, 3], lambda x, y, z: x + y + len(z))) == [4, 6, 8]

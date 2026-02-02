@@ -14,7 +14,7 @@ def filter(data: Iterable[T], predicate: Callable[[T, int], bool], /) -> Iterabl
 
 
 @overload
-def filter(data: Sequence[T], predicate: Callable[[T, int, Sequence[T]], bool], /) -> Iterable[T]: ...
+def filter(data: Iterable[T], predicate: Callable[[T, int, Sequence[T]], bool], /) -> Iterable[T]: ...
 
 
 @overload
@@ -26,7 +26,7 @@ def filter(predicate: Callable[[T, int], bool], /) -> Callable[[Iterable[T]], It
 
 
 @overload
-def filter(predicate: Callable[[T, int, Sequence[T]], bool], /) -> Callable[[Sequence[T]], Iterable[T]]: ...
+def filter(predicate: Callable[[T, int, Sequence[T]], bool], /) -> Callable[[Iterable[T]], Iterable[T]]: ...
 
 
 def filter(
@@ -53,6 +53,13 @@ def filter(
             return (item for index, item in enumerate(data) if callbackfn(item, index))
         case 3:
             callbackfn = cast(Callable[[T, int, Sequence[T]], bool], callbackfn)
-            return (item for index, item in enumerate(data) if callbackfn(item, index, data))
-        case _:
+            data_list = list(data)  # TODO: make conditional and configurable
+            # from collections.abc import Iterator
+
+            # def can_reiterate(iterable):
+            #     """Return True if iterable supports multiple passes."""
+            #     return isinstance(iterable, Collection) or hasattr(iterable, '__getitem__')
+
+            return (item for index, item in enumerate(data_list) if callbackfn(item, index, data_list))
+        case _:  # pragma: no cover
             raise ValueError(f'Unsupported number of parameters: {num_params}')
