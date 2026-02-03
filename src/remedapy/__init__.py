@@ -56,6 +56,7 @@ from .uncapitalise import uncapitalise
 from .unique import unique
 from .values import values
 from .zip import zip
+from .zip_with import zip_with
 
 __all__ = [
     'add',
@@ -116,4 +117,5 @@ __all__ = [
     'unique',
     'values',
     'zip',
+    'zip_with',
 ]

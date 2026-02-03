@@ -79,7 +79,7 @@
 - [ ] uniqueBy
 - [ ] uniqueWith
 - [x] zip
-- [ ] zipWith
+- [x] zipWith
 
 ### Function
 

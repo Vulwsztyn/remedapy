@@ -19,4 +19,4 @@ def zip(second: Iterable[U], /) -> Callable[[Iterable[T]], Iterable[tuple[T, U]]
 
 @make_data_last
 def zip(first: Iterable[T], second: Iterable[U], /) -> Iterable[tuple[T, U]]:
-    yield from real_zip(first, second)
+    yield from real_zip(first, second, strict=False)
