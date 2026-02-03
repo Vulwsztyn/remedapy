@@ -16,6 +16,12 @@ class TestUniqueWith:
                 lambda x, y: x['a'] % 2 == y['a'] % 2,
             ),
         ) == [{'a': 1}, {'a': 2}]
+        assert list(
+            R.unique_with(
+                [{'a': 1}, {'a': 2}, {'a': 2}, {'a': 5}, {'a': 1}, {'a': 6}, {'a': 7}],
+                lambda x, y: x['a'] % 3 == y['a'] % 3,
+            ),
+        ) == [{'a': 1}, {'a': 2}, {'a': 6}]
 
     def test_data_last(self):
         # R.unique_with(isEquals)(array)

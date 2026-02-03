@@ -13,6 +13,7 @@ def reduce(data: Iterable[T], callbackfn: Callable[[U, T], U], initial_value: U,
 def reduce(callbackfn: Callable[[U, T], U], initial_value: U, /) -> Callable[[Iterable[T]], U]: ...
 
 
+# TODO: I think rename to fold and remove initial from here
 def reduce(
     param1: Iterable[T] | Callable[[U, T], U],
     param2: Callable[[U, T], U] | U,
