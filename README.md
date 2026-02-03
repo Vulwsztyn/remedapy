@@ -31,7 +31,7 @@
 - [x] findLastIndex
 - [x] first
 - [ ] firstBy
-- [ ] flat
+- [x] flat
 - [x] flatMap
 - [ ] forEach
 - [ ] groupBy

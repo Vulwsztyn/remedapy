@@ -23,6 +23,7 @@ from .find_index import find_index
 from .find_last import find_last
 from .find_last_index import find_last_index
 from .first import first
+from .flat import flat
 from .flat_map import flat_map
 from .from_entries import from_entries
 from .from_keys import from_keys
@@ -101,6 +102,7 @@ __all__ = [
     'find_last',
     'find_last_index',
     'first',
+    'flat',
     'flat_map',
     'from_entries',
     'from_keys',
