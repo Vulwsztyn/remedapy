@@ -2,6 +2,7 @@ from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
 from .capitalise import capitalise
+from .chunk import chunk
 from .concat import concat
 from .constant import constant
 from .default_to import default_to
@@ -53,6 +54,7 @@ __all__ = [
     'all_pass',
     'any_pass',
     'capitalise',
+    'chunk',
     'concat',
     'constant',
     'default_to',
@@ -72,7 +74,6 @@ __all__ = [
     'identity',
     'invert',
     'keys',
-    'neq',
     'last',
     'length',
     'lt',
@@ -80,6 +81,7 @@ __all__ = [
     'map_to_obj',
     'map_with_feedback',
     'multiply',
+    'neq',
     'only',
     'pipe',
     'piped',
