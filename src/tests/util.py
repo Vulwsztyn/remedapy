@@ -7,3 +7,9 @@ class Spy:
 
     def __call__(self, *args: Any):
         self.calls.append(args)
+
+    def call_no_args(self):
+        self.calls.append(())
+
+    def call_one_int_arg(self, x: int):
+        self.calls.append((x,))

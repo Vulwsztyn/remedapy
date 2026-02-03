@@ -23,8 +23,10 @@ from .find_index import find_index
 from .find_last import find_last
 from .find_last_index import find_last_index
 from .first import first
+from .first_by import first_by
 from .flat import flat
 from .flat_map import flat_map
+from .for_each import for_each
 from .from_entries import from_entries
 from .from_keys import from_keys
 from .gt import gt
@@ -102,8 +104,10 @@ __all__ = [
     'find_last',
     'find_last_index',
     'first',
+    'first_by',
     'flat',
     'flat_map',
+    'for_each',
     'from_entries',
     'from_keys',
     'gt',

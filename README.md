@@ -30,10 +30,10 @@
 - [x] findLast
 - [x] findLastIndex
 - [x] first
-- [ ] firstBy
+- [x] firstBy
 - [x] flat
 - [x] flatMap
-- [ ] forEach
+- [x] forEach
 - [ ] groupBy
 - [ ] groupByProp
 - [ ] hasAtLeast
