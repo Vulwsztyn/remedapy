@@ -57,8 +57,8 @@
 - [ ] reverse
 - [ ] sample
 - [ ] shuffle
-- [ ] sort
-- [ ] sortBy
+- [x] sort - replaced by what sort_by is doing in js
+- [x] sortBy
 - [ ] sortedIndex
 - [ ] sortedIndexBy
 - [ ] sortedIndexWith

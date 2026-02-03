@@ -49,6 +49,7 @@ from .prop import prop
 from .random_string import random_string
 from .range import range
 from .reduce import reduce
+from .sort import sort
 from .splice import splice
 from .starts_with import starts_with
 from .subtract import subtract
@@ -122,6 +123,7 @@ __all__ = [
     'random_string',
     'range',
     'reduce',
+    'sort',
     'splice',
     'starts_with',
     'subtract',
