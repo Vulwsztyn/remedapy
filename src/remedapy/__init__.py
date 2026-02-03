@@ -17,6 +17,7 @@ from .filter import filter
 from .find import find
 from .find_index import find_index
 from .find_last import find_last
+from .find_last_index import find_last_index
 from .first import first
 from .from_entries import from_entries
 from .from_keys import from_keys
@@ -73,6 +74,7 @@ __all__ = [
     'find',
     'find_index',
     'find_last',
+    'find_last_index',
     'first',
     'from_entries',
     'from_keys',

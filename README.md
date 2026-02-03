@@ -28,7 +28,7 @@
 - [x] find
 - [x] findIndex
 - [x] findLast
-- [ ] findLastIndex
+- [x] findLastIndex
 - [x] first
 - [ ] firstBy
 - [ ] flat

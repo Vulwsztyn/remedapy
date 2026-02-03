@@ -14,6 +14,7 @@ def find_index(data: Iterable[T], predicate: Callable[[T], bool], /) -> int: ...
 def find_index(predicate: Callable[[T], bool], /) -> Callable[[Iterable[T]], int]: ...
 
 
+# TODO: here and in find_last_index: default?
 @make_data_last
 def find_index(data: Iterable[T], predicate: Callable[[T], bool], /):
     for i, item in enumerate(data):
