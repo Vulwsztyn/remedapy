@@ -9,6 +9,7 @@ from .count_by import count_by
 from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
+from .do_nothing import do_nothing
 from .drop import drop
 from .drop_while import drop_while
 from .ends_with import ends_with
@@ -67,6 +68,7 @@ __all__ = [
     'default_to',
     'difference',
     'difference_with',
+    'do_nothing',
     'drop',
     'drop_while',
     'ends_with',
