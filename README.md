@@ -189,5 +189,5 @@
 - [ ] toSnakeCase
 - [ ] toTitleCase
 - [x] toUpperCase
-- [ ] truncate
+- [x] truncate
 - [x] uncapitalize

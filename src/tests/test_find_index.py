@@ -11,6 +11,8 @@ class TestFind:
         result = R.find_index([1, 3, 4, 6], is_even)
         assert result == 2
         assert R.find_index([], is_even) == -1
+        none = R.find_index([], is_even, default=None)
+        assert none is None
 
     def test_data_last(self):
         # R.find_index(predicate)(data);
