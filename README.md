@@ -70,7 +70,7 @@
 - [ ] sumBy
 - [ ] swapIndices
 - [x] take
-- [ ] takeFirstBy
+- [x] takeFirstBy
 - [ ] takeLast
 - [ ] takeLastWhile
 - [x] takeWhile

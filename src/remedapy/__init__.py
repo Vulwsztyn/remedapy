@@ -53,6 +53,7 @@ from .splice import splice
 from .starts_with import starts_with
 from .subtract import subtract
 from .take import take
+from .take_first_by import take_first_by
 from .take_while import take_while
 from .tap import tap
 from .times import times
@@ -122,6 +123,7 @@ __all__ = [
     'starts_with',
     'subtract',
     'take',
+    'take_first_by',
     'take_while',
     'tap',
     'times',
