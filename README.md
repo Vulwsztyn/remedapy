@@ -54,7 +54,7 @@
 - [x] range
 - [ ] rankBy
 - [x] reduce
-- [ ] reverse
+- [x] reverse
 - [ ] sample
 - [ ] shuffle
 - [x] sort - replaced by what sort_by is doing in js
@@ -86,7 +86,7 @@
 - [ ] conditional
 - [x] constant
 - [ ] debounce
-- [ ] doNothing
+- [x] doNothing
 - [ ] funnel
 - [x] identity
 - [ ] once
