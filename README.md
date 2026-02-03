@@ -40,7 +40,7 @@
 - [ ] indexBy
 - [ ] intersection
 - [ ] intersectionWith
-- [ ] join
+- [x] join
 - [x] last
 - [x] length
 - [x] map

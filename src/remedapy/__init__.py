@@ -31,6 +31,7 @@ from .identity import identity
 from .invert import invert
 from .is_even import is_even
 from .is_odd import is_odd
+from .join import join
 from .keys import keys
 from .last import last
 from .length import length
@@ -98,6 +99,7 @@ __all__ = [
     'invert',
     'is_even',
     'is_odd',
+    'join',
     'keys',
     'last',
     'length',
