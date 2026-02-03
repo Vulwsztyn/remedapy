@@ -48,6 +48,7 @@ from .subtract import subtract
 from .take import take
 from .take_while import take_while
 from .tap import tap
+from .times import times
 from .to_lower_case import to_lower_case
 from .to_upper_case import to_upper_case
 from .uncapitalise import uncapitalise
@@ -105,6 +106,7 @@ __all__ = [
     'take',
     'take_while',
     'tap',
+    'times',
     'to_lower_case',
     'to_upper_case',
     'uncapitalise',

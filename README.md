@@ -74,7 +74,7 @@
 - [ ] takeLast
 - [ ] takeLastWhile
 - [x] takeWhile
-- [ ] times
+- [x] times
 - [x] unique
 - [ ] uniqueBy
 - [ ] uniqueWith
