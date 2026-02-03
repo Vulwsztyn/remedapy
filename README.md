@@ -59,8 +59,8 @@
 - [ ] shuffle
 - [x] sort - replaced by what sort_by is doing in js
 - [x] sortBy
-- [ ] sortedIndex
-- [ ] sortedIndexBy
+- [x] sortedIndex
+- [x] sortedIndexBy
 - [ ] sortedIndexWith
 - [ ] sortedLastIndex
 - [ ] sortedLastIndexBy

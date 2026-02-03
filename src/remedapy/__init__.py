@@ -50,6 +50,8 @@ from .random_string import random_string
 from .range import range
 from .reduce import reduce
 from .sort import sort
+from .sorted_index import sorted_index
+from .sorted_index_by import sorted_index_by
 from .splice import splice
 from .starts_with import starts_with
 from .subtract import subtract
@@ -124,6 +126,8 @@ __all__ = [
     'range',
     'reduce',
     'sort',
+    'sorted_index',
+    'sorted_index_by',
     'splice',
     'starts_with',
     'subtract',
