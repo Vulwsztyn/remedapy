@@ -20,7 +20,7 @@
 - [x] difference
 - [x] differenceWith
 - [x] drop
-- [ ] dropFirstBy
+- [x] dropFirstBy
 - [ ] dropLast
 - [ ] dropLastWhile
 - [x] dropWhile

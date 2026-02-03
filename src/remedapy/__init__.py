@@ -11,6 +11,7 @@ from .difference import difference
 from .difference_with import difference_with
 from .do_nothing import do_nothing
 from .drop import drop
+from .drop_first_by import drop_first_by
 from .drop_while import drop_while
 from .ends_with import ends_with
 from .entries import entries
@@ -74,6 +75,7 @@ __all__ = [
     'difference_with',
     'do_nothing',
     'drop',
+    'drop_first_by',
     'drop_while',
     'ends_with',
     'entries',
