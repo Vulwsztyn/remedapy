@@ -37,6 +37,7 @@ explicit = true
 
 [tool.pyright]
 typeCheckingMode = "strict"
+reportImplicitOverride = true
 
 [tool.ruff]
 # https://docs.astral.sh/ruff/configuration/
@@ -104,6 +105,7 @@ ignore = [
     "D102", # Missing docstring in public method
     "D103", # Missing docstring in public function
     "D104", # Missing docstring in public package
+    "D105", # Missing docstring in magic method
     "D107", # Missing docstring in public __init__
     "E741", # Avoid using variable names that are single characters
     # "D200", # One-line docstring should fit on one line

@@ -16,12 +16,15 @@ from .entries import entries
 from .filter import filter
 from .find import find
 from .find_index import find_index
+from .find_last import find_last
 from .first import first
 from .from_entries import from_entries
 from .from_keys import from_keys
 from .gt import gt
 from .identity import identity
 from .invert import invert
+from .is_even import is_even
+from .is_odd import is_odd
 from .keys import keys
 from .last import last
 from .length import length
@@ -69,12 +72,15 @@ __all__ = [
     'filter',
     'find',
     'find_index',
+    'find_last',
     'first',
     'from_entries',
     'from_keys',
     'gt',
     'identity',
     'invert',
+    'is_even',
+    'is_odd',
     'keys',
     'last',
     'length',

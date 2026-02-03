@@ -27,7 +27,7 @@
 - [x] filter
 - [x] find
 - [x] findIndex
-- [ ] findLast
+- [x] findLast
 - [ ] findLastIndex
 - [x] first
 - [ ] firstBy
