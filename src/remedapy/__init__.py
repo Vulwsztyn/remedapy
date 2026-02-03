@@ -54,6 +54,7 @@ from .starts_with import starts_with
 from .subtract import subtract
 from .take import take
 from .take_first_by import take_first_by
+from .take_last import take_last
 from .take_while import take_while
 from .tap import tap
 from .times import times
@@ -124,6 +125,7 @@ __all__ = [
     'subtract',
     'take',
     'take_first_by',
+    'take_last',
     'take_while',
     'tap',
     'times',

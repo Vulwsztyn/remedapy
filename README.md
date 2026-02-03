@@ -71,7 +71,7 @@
 - [ ] swapIndices
 - [x] take
 - [x] takeFirstBy
-- [ ] takeLast
+- [x] takeLast
 - [ ] takeLastWhile
 - [x] takeWhile
 - [x] times
