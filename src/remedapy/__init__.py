@@ -5,6 +5,7 @@ from .capitalise import capitalise
 from .chunk import chunk
 from .concat import concat
 from .constant import constant
+from .count_by import count_by
 from .default_to import default_to
 from .difference import difference
 from .difference_with import difference_with
@@ -57,6 +58,7 @@ __all__ = [
     'chunk',
     'concat',
     'constant',
+    'count_by',
     'default_to',
     'difference',
     'difference_with',

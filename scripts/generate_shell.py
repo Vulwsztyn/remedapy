@@ -15,6 +15,16 @@ clone = args.clone
 init = Path(__file__).parent.parent / 'src' / 'remedapy'/ '__init__.py'
 init_text = init.read_text()
 imports = set(re.findall(r'import (\w+)\n', init_text))
+imports = list(sorted(imports))
+new_init_text = ''
+for x in imports:
+    new_init_text += f'from .{x} import {x}\n'
+new_init_text += '\n__all__ = [\n'
+for x in imports:
+    new_init_text += f"'{x}',\n"
+new_init_text += ']\n'
+print(new_init_text)
+init.write_text(new_init_text)
 for what in whats:
     imports.add(what)
     print(what, clone)
@@ -57,13 +67,3 @@ for what in whats:
         })
         print(x)
         what_test_path.write_text(x)
-imports = list(sorted(imports))
-new_init_text = ''
-for x in imports:
-    new_init_text += f'from .{x} import {x}\n'
-new_init_text += '\n__all__ = [\n'
-for x in imports:
-    new_init_text += f"'{x}',\n"
-new_init_text += ']\n'
-print(new_init_text)
-init.write_text(new_init_text)

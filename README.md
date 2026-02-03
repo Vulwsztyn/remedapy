@@ -14,9 +14,9 @@
 
 - [x] allPass
 - [x] anyPass
-- [ ] chunk
+- [x] chunk
 - [x] concat
-- [ ] countBy
+- [x] countBy
 - [x] difference
 - [x] differenceWith
 - [x] drop
