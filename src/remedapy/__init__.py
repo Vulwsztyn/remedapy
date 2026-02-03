@@ -52,6 +52,7 @@ from .reduce import reduce
 from .splice import splice
 from .starts_with import starts_with
 from .subtract import subtract
+from .swap_indices import swap_indices
 from .take import take
 from .take_first_by import take_first_by
 from .take_last import take_last
@@ -124,6 +125,7 @@ __all__ = [
     'splice',
     'starts_with',
     'subtract',
+    'swap_indices',
     'take',
     'take_first_by',
     'take_last',

@@ -68,11 +68,11 @@
 - [ ] splitAt
 - [ ] splitWhen
 - [ ] sumBy
-- [ ] swapIndices
+- [x] swapIndices
 - [x] take
 - [x] takeFirstBy
 - [x] takeLast
-- [ ] takeLastWhile
+- [x] takeLastWhile
 - [x] takeWhile
 - [x] times
 - [x] unique

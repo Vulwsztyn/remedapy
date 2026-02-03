@@ -49,11 +49,6 @@ def filter(
         case 3:
             callbackfn = cast(Callable[[T, int, Sequence[T]], bool], callbackfn)
             data_list = list(data)  # TODO: make conditional and configurable
-            # from collections.abc import Iterator
-
-            # def can_reiterate(iterable):
-            #     """Return True if iterable supports multiple passes."""
-            #     return isinstance(iterable, Collection) or hasattr(iterable, '__getitem__')
 
             return (item for index, item in enumerate(data_list) if callbackfn(item, index, data_list))
         case _:  # pragma: no cover
