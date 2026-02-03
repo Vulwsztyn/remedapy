@@ -21,7 +21,7 @@
 - [x] differenceWith
 - [x] drop
 - [x] dropFirstBy
-- [ ] dropLast
+- [x] dropLast
 - [ ] dropLastWhile
 - [x] dropWhile
 - [x] filter
