@@ -13,6 +13,7 @@ from .do_nothing import do_nothing
 from .drop import drop
 from .drop_first_by import drop_first_by
 from .drop_last import drop_last
+from .drop_last_while import drop_last_while
 from .drop_while import drop_while
 from .ends_with import ends_with
 from .entries import entries
@@ -78,6 +79,7 @@ __all__ = [
     'drop',
     'drop_first_by',
     'drop_last',
+    'drop_last_while',
     'drop_while',
     'ends_with',
     'entries',
