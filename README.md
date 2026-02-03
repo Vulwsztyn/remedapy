@@ -77,7 +77,7 @@
 - [x] times
 - [x] unique
 - [x] uniqueBy
-- [ ] uniqueWith
+- [x] uniqueWith
 - [x] zip
 - [x] zipWith
 
