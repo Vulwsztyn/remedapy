@@ -47,7 +47,7 @@
 - [x] mapToObj
 - [x] mapWithFeedback
 - [ ] meanBy
-- [ ] mergeAll
+- [x] mergeAll
 - [ ] nthBy
 - [x] only
 - [ ] partition

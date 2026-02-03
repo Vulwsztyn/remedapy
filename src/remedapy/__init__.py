@@ -39,6 +39,7 @@ from .lt import lt
 from .map import map
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
+from .merge_all import merge_all
 from .multiply import multiply
 from .neq import neq
 from .only import only
@@ -107,6 +108,7 @@ __all__ = [
     'map',
     'map_to_obj',
     'map_with_feedback',
+    'merge_all',
     'multiply',
     'neq',
     'only',
