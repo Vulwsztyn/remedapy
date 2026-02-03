@@ -22,7 +22,7 @@
 - [x] drop
 - [x] dropFirstBy
 - [x] dropLast
-- [ ] dropLastWhile
+- [x] dropLastWhile
 - [x] dropWhile
 - [x] filter
 - [x] find
@@ -32,7 +32,7 @@
 - [x] first
 - [ ] firstBy
 - [ ] flat
-- [ ] flatMap
+- [x] flatMap
 - [ ] forEach
 - [ ] groupBy
 - [ ] groupByProp
