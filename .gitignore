@@ -7,3 +7,5 @@ dist/
 .ruff_cache/
 typedoc-output.json
 .coverage
+.env
+.idea/

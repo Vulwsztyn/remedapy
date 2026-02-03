@@ -54,6 +54,7 @@ from .to_lower_case import to_lower_case
 from .to_upper_case import to_upper_case
 from .uncapitalise import uncapitalise
 from .unique import unique
+from .unique_by import unique_by
 from .values import values
 from .zip import zip
 from .zip_with import zip_with
@@ -115,6 +116,7 @@ __all__ = [
     'to_upper_case',
     'uncapitalise',
     'unique',
+    'unique_by',
     'values',
     'zip',
     'zip_with',

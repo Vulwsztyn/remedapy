@@ -76,7 +76,7 @@
 - [x] takeWhile
 - [x] times
 - [x] unique
-- [ ] uniqueBy
+- [x] uniqueBy
 - [ ] uniqueWith
 - [x] zip
 - [x] zipWith
