@@ -33,6 +33,8 @@ from .group_by import group_by
 from .group_by_prop import group_by_prop
 from .gt import gt
 from .identity import identity
+from .intersection import intersection
+from .intersection_with import intersection_with
 from .invert import invert
 from .is_even import is_even
 from .is_odd import is_odd
@@ -123,6 +125,8 @@ __all__ = [
     'group_by_prop',
     'gt',
     'identity',
+    'intersection',
+    'intersection_with',
     'invert',
     'is_even',
     'is_odd',

@@ -38,8 +38,8 @@
 - [x] groupByProp
 - [ ] hasAtLeast
 - [ ] indexBy
-- [ ] intersection
-- [ ] intersectionWith
+- [x] intersection
+- [x] intersectionWith
 - [x] join
 - [x] last
 - [x] length
