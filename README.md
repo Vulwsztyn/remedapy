@@ -36,7 +36,7 @@
 - [x] forEach
 - [x] groupBy
 - [x] groupByProp
-- [ ] hasAtLeast
+- [ ] hasAtLeast - not doing this
 - [x] indexBy
 - [x] intersection
 - [x] intersectionWith
@@ -50,7 +50,7 @@
 - [x] mergeAll
 - [ ] nthBy
 - [x] only
-- [ ] partition
+- [x] partition
 - [x] range
 - [ ] rankBy
 - [x] reduce

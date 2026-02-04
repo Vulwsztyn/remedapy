@@ -52,6 +52,7 @@ from .multiply import multiply
 from .neq import neq
 from .once import once
 from .only import only
+from .partition import partition
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
@@ -145,6 +146,7 @@ __all__ = [
     'neq',
     'once',
     'only',
+    'partition',
     'pipe',
     'piped',
     'prop',
