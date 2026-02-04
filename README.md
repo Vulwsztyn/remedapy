@@ -180,7 +180,7 @@
 - [x] capitalize
 - [x] endsWith
 - [x] randomString
-- [ ] sliceString
+- [x] sliceString
 - [ ] split
 - [x] startsWith
 - [ ] toCamelCase

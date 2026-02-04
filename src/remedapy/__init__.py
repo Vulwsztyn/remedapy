@@ -53,6 +53,7 @@ from .random_string import random_string
 from .range import range
 from .reduce import reduce
 from .reverse import reverse
+from .slice_string import slice_string
 from .sort import sort
 from .sorted_index import sorted_index
 from .sorted_index_by import sorted_index_by
@@ -134,6 +135,7 @@ __all__ = [
     'range',
     'reduce',
     'reverse',
+    'slice_string',
     'sort',
     'sorted_index',
     'sorted_index_by',
