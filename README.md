@@ -164,10 +164,10 @@
 - [ ] pick
 - [ ] pickBy
 - [x] prop
-- [ ] pullObject
-- [ ] set
-- [ ] setPath
-- [ ] swapProps
+- [x] pullObject
+- [x] set
+- [x] setPath
+- [x] swapProps
 - [x] values
 
 ### Other

@@ -49,10 +49,13 @@ from .only import only
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
+from .pull_object import pull_object
 from .random_string import random_string
 from .range import range
 from .reduce import reduce
 from .reverse import reverse
+from .set import set
+from .set_path import set_path
 from .slice_string import slice_string
 from .sort import sort
 from .sorted_index import sorted_index
@@ -62,6 +65,7 @@ from .split import split
 from .starts_with import starts_with
 from .subtract import subtract
 from .swap_indices import swap_indices
+from .swap_props import swap_props
 from .take import take
 from .take_first_by import take_first_by
 from .take_last import take_last
@@ -132,10 +136,13 @@ __all__ = [
     'pipe',
     'piped',
     'prop',
+    'pull_object',
     'random_string',
     'range',
     'reduce',
     'reverse',
+    'set',
+    'set_path',
     'slice_string',
     'sort',
     'sorted_index',
@@ -145,6 +152,7 @@ __all__ = [
     'starts_with',
     'subtract',
     'swap_indices',
+    'swap_props',
     'take',
     'take_first_by',
     'take_last',
