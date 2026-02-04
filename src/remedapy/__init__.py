@@ -29,6 +29,8 @@ from .flat_map import flat_map
 from .for_each import for_each
 from .from_entries import from_entries
 from .from_keys import from_keys
+from .group_by import group_by
+from .group_by_prop import group_by_prop
 from .gt import gt
 from .identity import identity
 from .invert import invert
@@ -45,6 +47,7 @@ from .map_with_feedback import map_with_feedback
 from .merge_all import merge_all
 from .multiply import multiply
 from .neq import neq
+from .once import once
 from .only import only
 from .pipe import pipe
 from .piped import piped
@@ -116,6 +119,8 @@ __all__ = [
     'for_each',
     'from_entries',
     'from_keys',
+    'group_by',
+    'group_by_prop',
     'gt',
     'identity',
     'invert',
@@ -132,6 +137,7 @@ __all__ = [
     'merge_all',
     'multiply',
     'neq',
+    'once',
     'only',
     'pipe',
     'piped',

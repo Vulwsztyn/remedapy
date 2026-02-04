@@ -34,8 +34,8 @@
 - [x] flat
 - [x] flatMap
 - [x] forEach
-- [ ] groupBy
-- [ ] groupByProp
+- [x] groupBy
+- [x] groupByProp
 - [ ] hasAtLeast
 - [ ] indexBy
 - [ ] intersection
@@ -89,7 +89,7 @@
 - [x] doNothing
 - [ ] funnel
 - [x] identity
-- [ ] once
+- [x] once
 - [ ] partialBind
 - [ ] partialLastBind
 - [x] pipe
