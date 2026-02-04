@@ -37,7 +37,7 @@
 - [x] groupBy
 - [x] groupByProp
 - [ ] hasAtLeast
-- [ ] indexBy
+- [x] indexBy
 - [x] intersection
 - [x] intersectionWith
 - [x] join
