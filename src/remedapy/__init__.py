@@ -58,6 +58,7 @@ from .sort import sort
 from .sorted_index import sorted_index
 from .sorted_index_by import sorted_index_by
 from .splice import splice
+from .split import split
 from .starts_with import starts_with
 from .subtract import subtract
 from .swap_indices import swap_indices
@@ -140,6 +141,7 @@ __all__ = [
     'sorted_index',
     'sorted_index_by',
     'splice',
+    'split',
     'starts_with',
     'subtract',
     'swap_indices',

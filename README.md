@@ -181,7 +181,7 @@
 - [x] endsWith
 - [x] randomString
 - [x] sliceString
-- [ ] split
+- [x] split
 - [x] startsWith
 - [ ] toCamelCase
 - [ ] toKebabCase
