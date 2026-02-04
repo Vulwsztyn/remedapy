@@ -65,8 +65,8 @@
 - [ ] sortedLastIndex
 - [ ] sortedLastIndexBy
 - [x] splice
-- [ ] splitAt
-- [ ] splitWhen
+- [x] splitAt
+- [x] splitWhen
 - [ ] sumBy
 - [x] swapIndices
 - [x] take

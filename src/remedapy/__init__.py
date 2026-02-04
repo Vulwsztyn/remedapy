@@ -17,6 +17,7 @@ from .drop_last_while import drop_last_while
 from .drop_while import drop_while
 from .ends_with import ends_with
 from .entries import entries
+from .eq import eq
 from .filter import filter
 from .find import find
 from .find_index import find_index
@@ -69,6 +70,8 @@ from .sorted_index import sorted_index
 from .sorted_index_by import sorted_index_by
 from .splice import splice
 from .split import split
+from .split_at import split_at
+from .split_when import split_when
 from .starts_with import starts_with
 from .subtract import subtract
 from .swap_indices import swap_indices
@@ -111,6 +114,7 @@ __all__ = [
     'drop_while',
     'ends_with',
     'entries',
+    'eq',
     'filter',
     'find',
     'find_index',
@@ -163,6 +167,8 @@ __all__ = [
     'sorted_index_by',
     'splice',
     'split',
+    'split_at',
+    'split_when',
     'starts_with',
     'subtract',
     'swap_indices',
