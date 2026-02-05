@@ -48,15 +48,15 @@
 - [x] mapWithFeedback
 - [ ] meanBy
 - [x] mergeAll
-- [ ] nthBy
+- [x] nthBy
 - [x] only
 - [x] partition
 - [x] range
 - [ ] rankBy
 - [x] reduce
 - [x] reverse
-- [ ] sample
-- [ ] shuffle
+- [x] sample
+- [x] shuffle
 - [x] sort - replaced by what sort_by is doing in js
 - [x] sortBy
 - [x] sortedIndex

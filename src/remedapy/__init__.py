@@ -51,6 +51,7 @@ from .map_with_feedback import map_with_feedback
 from .merge_all import merge_all
 from .multiply import multiply
 from .neq import neq
+from .nth_by import nth_by
 from .once import once
 from .only import only
 from .partition import partition
@@ -62,8 +63,10 @@ from .random_string import random_string
 from .range import range
 from .reduce import reduce
 from .reverse import reverse
+from .sample import sample
 from .set import set
 from .set_path import set_path
+from .shuffle import shuffle
 from .slice_string import slice_string
 from .sort import sort
 from .sorted_index import sorted_index
@@ -148,6 +151,7 @@ __all__ = [
     'merge_all',
     'multiply',
     'neq',
+    'nth_by',
     'once',
     'only',
     'partition',
@@ -159,8 +163,10 @@ __all__ = [
     'range',
     'reduce',
     'reverse',
+    'sample',
     'set',
     'set_path',
+    'shuffle',
     'slice_string',
     'sort',
     'sorted_index',
