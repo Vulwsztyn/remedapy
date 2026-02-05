@@ -3,7 +3,6 @@ from collections.abc import Callable
 from typing import Any, Concatenate, ParamSpec, TypeVar
 
 DataT = TypeVar('DataT')
-DataT2 = TypeVar('DataT2')
 P = ParamSpec('P')
 R = TypeVar('R')
 
@@ -21,6 +20,9 @@ def make_data_last(
         return lambda data: f(data, *args, **kwargs)
 
     return inner  # pyright: ignore[reportReturnType]
+
+
+DataT2 = TypeVar('DataT2')
 
 
 def make_data_last2(

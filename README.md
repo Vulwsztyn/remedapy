@@ -36,7 +36,7 @@
 - [x] forEach
 - [x] groupBy
 - [x] groupByProp
-- [ ] hasAtLeast - not doing this
+- [x] hasAtLeast - not doing this
 - [x] indexBy
 - [x] intersection
 - [x] intersectionWith
@@ -46,13 +46,13 @@
 - [x] map
 - [x] mapToObj
 - [x] mapWithFeedback
-- [ ] meanBy
+- [x] meanBy
 - [x] mergeAll
 - [x] nthBy
 - [x] only
 - [x] partition
 - [x] range
-- [ ] rankBy
+- [x] rankBy
 - [x] reduce
 - [x] reverse
 - [x] sample
@@ -67,7 +67,7 @@
 - [x] splice
 - [x] splitAt
 - [x] splitWhen
-- [ ] sumBy
+- [x] sumBy
 - [x] swapIndices
 - [x] take
 - [x] takeFirstBy
@@ -85,13 +85,13 @@
 
 - [ ] conditional
 - [x] constant
-- [ ] debounce
+- [x] debounce - deprecated
 - [x] doNothing
-- [ ] funnel
+- [x] funnel - frontend related so no sense
 - [x] identity
 - [x] once
-- [ ] partialBind
-- [ ] partialLastBind
+- [x] partialBind
+- [x] partialLastBind - no way to type this
 - [x] pipe
 - [x] piped
 - [ ] purry

@@ -48,12 +48,14 @@ from .lt import lt
 from .map import map
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
+from .mean_by import mean_by
 from .merge_all import merge_all
 from .multiply import multiply
 from .neq import neq
 from .nth_by import nth_by
 from .once import once
 from .only import only
+from .partial import partial
 from .partition import partition
 from .pipe import pipe
 from .piped import piped
@@ -61,6 +63,7 @@ from .prop import prop
 from .pull_object import pull_object
 from .random_string import random_string
 from .range import range
+from .rank_by import rank_by
 from .reduce import reduce
 from .reverse import reverse
 from .sample import sample
@@ -80,6 +83,7 @@ from .split_at import split_at
 from .split_when import split_when
 from .starts_with import starts_with
 from .subtract import subtract
+from .sum_by import sum_by
 from .swap_indices import swap_indices
 from .swap_props import swap_props
 from .take import take
@@ -151,12 +155,14 @@ __all__ = [
     'map',
     'map_to_obj',
     'map_with_feedback',
+    'mean_by',
     'merge_all',
     'multiply',
     'neq',
     'nth_by',
     'once',
     'only',
+    'partial',
     'partition',
     'pipe',
     'piped',
@@ -164,6 +170,7 @@ __all__ = [
     'pull_object',
     'random_string',
     'range',
+    'rank_by',
     'reduce',
     'reverse',
     'sample',
@@ -183,6 +190,7 @@ __all__ = [
     'split_when',
     'starts_with',
     'subtract',
+    'sum_by',
     'swap_indices',
     'swap_props',
     'take',
