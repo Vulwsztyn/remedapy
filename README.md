@@ -61,9 +61,9 @@
 - [x] sortBy
 - [x] sortedIndex
 - [x] sortedIndexBy
-- [ ] sortedIndexWith
-- [ ] sortedLastIndex
-- [ ] sortedLastIndexBy
+- [x] sortedIndexWith
+- [x] sortedLastIndex
+- [x] sortedLastIndexBy
 - [x] splice
 - [x] splitAt
 - [x] splitWhen

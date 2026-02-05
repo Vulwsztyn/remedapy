@@ -71,6 +71,9 @@ from .slice_string import slice_string
 from .sort import sort
 from .sorted_index import sorted_index
 from .sorted_index_by import sorted_index_by
+from .sorted_index_with import sorted_index_with
+from .sorted_last_index import sorted_last_index
+from .sorted_last_index_by import sorted_last_index_by
 from .splice import splice
 from .split import split
 from .split_at import split_at
@@ -171,6 +174,9 @@ __all__ = [
     'sort',
     'sorted_index',
     'sorted_index_by',
+    'sorted_index_with',
+    'sorted_last_index',
+    'sorted_last_index_by',
     'splice',
     'split',
     'split_at',
