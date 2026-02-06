@@ -41,13 +41,23 @@ from .index_by import index_by
 from .intersection import intersection
 from .intersection_with import intersection_with
 from .invert import invert
+from .is_bool import is_bool
+from .is_empty import is_empty
 from .is_even import is_even
 from .is_float import is_float
 from .is_int import is_int
+from .is_list import is_list
 from .is_none import is_none
 from .is_number import is_number
 from .is_odd import is_odd
+from .is_proper_subset import is_proper_subset
+from .is_proper_superset import is_proper_superset
+from .is_sequence import is_sequence
+from .is_sized import is_sized
 from .is_string import is_string
+from .is_subset import is_subset
+from .is_superset import is_superset
+from .is_truthy import is_truthy
 from .join import join
 from .keys import keys
 from .last import last
@@ -159,13 +169,23 @@ __all__ = [
     'intersection',
     'intersection_with',
     'invert',
+    'is_bool',
+    'is_empty',
     'is_even',
     'is_float',
     'is_int',
+    'is_list',
     'is_none',
     'is_number',
     'is_odd',
+    'is_proper_subset',
+    'is_proper_superset',
+    'is_sequence',
+    'is_sized',
     'is_string',
+    'is_subset',
+    'is_superset',
+    'is_truthy',
     'join',
     'keys',
     'last',

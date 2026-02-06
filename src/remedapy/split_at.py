@@ -2,7 +2,7 @@ from collections.abc import Callable, Iterable, Sequence
 from typing import TypeVar, overload
 
 from remedapy.decorator import make_data_last
-from remedapy.util import is_sequence
+from remedapy.is_sequence import is_sequence
 
 T = TypeVar('T')
 
