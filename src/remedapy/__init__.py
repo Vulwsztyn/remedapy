@@ -67,6 +67,7 @@ from .lt import lt
 from .map import map
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
+from .mean import mean
 from .mean_by import mean_by
 from .merge_all import merge_all
 from .multiply import multiply
@@ -85,6 +86,7 @@ from .range import range
 from .rank_by import rank_by
 from .reduce import reduce
 from .reverse import reverse
+from .round import round
 from .sample import sample
 from .set import set
 from .set_path import set_path
@@ -195,6 +197,7 @@ __all__ = [
     'map',
     'map_to_obj',
     'map_with_feedback',
+    'mean',
     'mean_by',
     'merge_all',
     'multiply',
@@ -213,6 +216,7 @@ __all__ = [
     'rank_by',
     'reduce',
     'reverse',
+    'round',
     'sample',
     'set',
     'set_path',

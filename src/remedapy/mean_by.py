@@ -23,4 +23,4 @@ def mean_by(data: Iterable[T], fn: Callable[[T], float | int], /) -> float:
     for item in data:
         sum_ += fn(item)
         len_ += 1
-    return sum_ / len_
+    return sum_ / len_ if len_ > 0 else 0

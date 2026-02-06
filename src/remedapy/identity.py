@@ -1,11 +1,19 @@
 from collections.abc import Callable
-from typing import TypeVar
+from typing import TypeVar, overload
+
+from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
 
 
-def identity() -> Callable[[T], T]:
-    def fn(x: T) -> T:
-        return x
+@overload
+def identity(x: T, /) -> T: ...
 
-    return fn
+
+@overload
+def identity() -> Callable[[T], T]: ...
+
+
+@make_data_last
+def identity(x: T, /) -> T:
+    return x

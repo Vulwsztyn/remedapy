@@ -99,14 +99,14 @@
 
 ### Guard
 
-- [ ] hasSubObject
-- [ ] isArray
+- [] hasSubObject
+- [x] isArray
 - [ ] isBigInt
-- [ ] isBoolean
+- [x] isBoolean
 - [ ] isDate
 - [ ] isDeepEqual
 - [ ] isDefined
-- [ ] isEmpty
+- [x] isEmpty
 - [ ] isEmptyish
 - [ ] isError
 - [ ] isFunction
@@ -123,7 +123,7 @@
 - [ ] isStrictEqual
 - [x] isString
 - [x] isSymbol - no sense
-- [ ] isTruthy
+- [x] isTruthy
 
 ### Number
 
@@ -131,14 +131,14 @@
 - [x] ceil
 - [ ] clamp
 - [ ] divide
-- [ ] floor
-- [ ] mean
+- [x] floor
+- [x] mean
 - [ ] median
 - [x] multiply
 - [ ] product
 - [ ] randomBigInt
 - [ ] randomInteger
-- [ ] round
+- [x] round
 - [x] subtract
 - [ ] sum
 
