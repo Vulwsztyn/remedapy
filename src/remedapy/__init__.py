@@ -32,6 +32,7 @@ from .floor import floor
 from .for_each import for_each
 from .from_entries import from_entries
 from .from_keys import from_keys
+from .ge import ge
 from .group_by import group_by
 from .group_by_prop import group_by_prop
 from .gt import gt
@@ -45,6 +46,7 @@ from .is_odd import is_odd
 from .join import join
 from .keys import keys
 from .last import last
+from .le import le
 from .length import length
 from .lt import lt
 from .map import map
@@ -142,6 +144,7 @@ __all__ = [
     'for_each',
     'from_entries',
     'from_keys',
+    'ge',
     'group_by',
     'group_by_prop',
     'gt',
@@ -155,6 +158,7 @@ __all__ = [
     'join',
     'keys',
     'last',
+    'le',
     'length',
     'lt',
     'map',

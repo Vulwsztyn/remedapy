@@ -1,5 +1,7 @@
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Sequence
 from typing import TYPE_CHECKING, overload
+
+import remedapy as R
 
 from .decorator import make_data_last
 
@@ -8,18 +10,13 @@ if TYPE_CHECKING:
 
 
 @overload
-def sorted_last_index(data: Iterable['SupportsRichComparisonT'], item: 'SupportsRichComparisonT', /) -> int: ...
+def sorted_last_index(data: Sequence['SupportsRichComparisonT'], item: 'SupportsRichComparisonT', /) -> int: ...
 
 
 @overload
-def sorted_last_index(item: 'SupportsRichComparisonT', /) -> Callable[[Iterable['SupportsRichComparisonT']], int]: ...
+def sorted_last_index(item: 'SupportsRichComparisonT', /) -> Callable[[Sequence['SupportsRichComparisonT']], int]: ...
 
 
 @make_data_last
-def sorted_last_index(data: Iterable['SupportsRichComparisonT'], item: 'SupportsRichComparisonT', /) -> int:
-    # TODO: use bisect
-    s = sorted(data)
-    for i, v in enumerate(s):
-        if v > item:  # pyright: ignore[reportOperatorIssue]
-            return i
-    return len(s)
+def sorted_last_index(data: Sequence['SupportsRichComparisonT'], item: 'SupportsRichComparisonT', /) -> int:
+    return R.sorted_index_with(data, R.le(item))
