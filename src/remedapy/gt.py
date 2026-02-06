@@ -6,6 +6,9 @@ from remedapy.decorator import make_data_last
 T = TypeVar('T')
 
 
+# TODO: filter on array of ints with this should return array of ints
+
+
 @overload
 def gt(addend: int | float, /) -> Callable[[int | float], bool]: ...
 

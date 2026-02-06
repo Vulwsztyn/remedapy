@@ -95,7 +95,7 @@
 - [x] pipe
 - [x] piped
 - [ ] purry
-- [ ] when
+- [x] when
 
 ### Guard
 
@@ -112,17 +112,17 @@
 - [ ] isFunction
 - [ ] isIncludedIn
 - [ ] isNonNull
-- [ ] isNonNullish
+- [x] isNonNullish
 - [ ] isNot
 - [ ] isNullish
-- [ ] isNumber
+- [x] isNumber
 - [ ] isObjectType
 - [ ] isPlainObject
 - [ ] isPromise
 - [ ] isShallowEqual
 - [ ] isStrictEqual
-- [ ] isString
-- [ ] isSymbol
+- [x] isString
+- [x] isSymbol - no sense
 - [ ] isTruthy
 
 ### Number

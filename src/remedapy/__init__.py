@@ -42,7 +42,12 @@ from .intersection import intersection
 from .intersection_with import intersection_with
 from .invert import invert
 from .is_even import is_even
+from .is_float import is_float
+from .is_int import is_int
+from .is_none import is_none
+from .is_number import is_number
 from .is_odd import is_odd
+from .is_string import is_string
 from .join import join
 from .keys import keys
 from .last import last
@@ -106,6 +111,7 @@ from .unique import unique
 from .unique_by import unique_by
 from .unique_with import unique_with
 from .values import values
+from .when import when
 from .zip import zip
 from .zip_with import zip_with
 
@@ -154,7 +160,12 @@ __all__ = [
     'intersection_with',
     'invert',
     'is_even',
+    'is_float',
+    'is_int',
+    'is_none',
+    'is_number',
     'is_odd',
+    'is_string',
     'join',
     'keys',
     'last',
@@ -218,6 +229,7 @@ __all__ = [
     'unique_by',
     'unique_with',
     'values',
+    'when',
     'zip',
     'zip_with',
 ]
