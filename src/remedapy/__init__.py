@@ -28,6 +28,7 @@ from .first import first
 from .first_by import first_by
 from .flat import flat
 from .flat_map import flat_map
+from .floor import floor
 from .for_each import for_each
 from .from_entries import from_entries
 from .from_keys import from_keys
@@ -136,6 +137,7 @@ __all__ = [
     'first_by',
     'flat',
     'flat_map',
+    'floor',
     'for_each',
     'from_entries',
     'from_keys',
