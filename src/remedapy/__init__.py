@@ -85,6 +85,7 @@ from .split_at import split_at
 from .split_when import split_when
 from .starts_with import starts_with
 from .subtract import subtract
+from .sum import sum
 from .sum_by import sum_by
 from .swap_indices import swap_indices
 from .swap_props import swap_props
@@ -194,6 +195,7 @@ __all__ = [
     'split_when',
     'starts_with',
     'subtract',
+    'sum',
     'sum_by',
     'swap_indices',
     'swap_props',
