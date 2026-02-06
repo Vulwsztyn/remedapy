@@ -128,7 +128,7 @@
 ### Number
 
 - [x] add
-- [ ] ceil
+- [x] ceil
 - [ ] clamp
 - [ ] divide
 - [ ] floor

@@ -2,6 +2,7 @@ from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
 from .capitalise import capitalise
+from .ceil import ceil
 from .chunk import chunk
 from .concat import concat
 from .constant import constant
@@ -109,6 +110,7 @@ __all__ = [
     'all_pass',
     'any_pass',
     'capitalise',
+    'ceil',
     'chunk',
     'concat',
     'constant',
