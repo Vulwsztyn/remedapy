@@ -117,6 +117,7 @@ from .tap import tap
 from .times import times
 from .to_lower_case import to_lower_case
 from .to_upper_case import to_upper_case
+from .to_words import to_words
 from .truncate import truncate
 from .uncapitalise import uncapitalise
 from .unique import unique
@@ -247,6 +248,7 @@ __all__ = [
     'times',
     'to_lower_case',
     'to_upper_case',
+    'to_words',
     'truncate',
     'uncapitalise',
     'unique',
