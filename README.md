@@ -184,7 +184,7 @@
 - [x] split
 - [x] startsWith
 - [ ] toCamelCase
-- [ ] toKebabCase
+- [x] toKebabCase
 - [x] toLowerCase
 - [ ] toSnakeCase
 - [ ] toTitleCase
