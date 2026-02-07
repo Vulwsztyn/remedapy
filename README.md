@@ -183,11 +183,11 @@
 - [x] sliceString
 - [x] split
 - [x] startsWith
-- [ ] toCamelCase
+- [x] toCamelCase
 - [x] toKebabCase
 - [x] toLowerCase
-- [ ] toSnakeCase
-- [ ] toTitleCase
+- [x] toSnakeCase
+- [x] toTitleCase
 - [x] toUpperCase
 - [x] truncate
 - [x] uncapitalize

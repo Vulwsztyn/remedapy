@@ -115,8 +115,11 @@ from .take_last_while import take_last_while
 from .take_while import take_while
 from .tap import tap
 from .times import times
+from .to_camel_case import to_camel_case
 from .to_kebab_case import to_kebab_case
 from .to_lower_case import to_lower_case
+from .to_snake_case import to_snake_case
+from .to_title_case import to_title_case
 from .to_upper_case import to_upper_case
 from .to_words import to_words
 from .truncate import truncate
@@ -247,8 +250,11 @@ __all__ = [
     'take_while',
     'tap',
     'times',
+    'to_camel_case',
     'to_kebab_case',
     'to_lower_case',
+    'to_snake_case',
+    'to_title_case',
     'to_upper_case',
     'to_words',
     'truncate',
