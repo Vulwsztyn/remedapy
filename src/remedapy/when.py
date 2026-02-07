@@ -3,7 +3,7 @@ from typing import ParamSpec, TypeVar, overload
 
 from remedapy.decorator import make_data_last
 
-# TODO: onFalse, args, onTrue with args for map
+# TODO: onFalse
 
 T = TypeVar('T')
 R = TypeVar('R')

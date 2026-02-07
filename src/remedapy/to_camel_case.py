@@ -20,8 +20,7 @@ def to_camel_case(s: str, /, *, preserveConsecutiveUppercase: bool = True) -> st
         R.when(lambda x: all(not x.islower() for x in x), R.to_lower_case),
         R.to_words,
         # TODO 1: no params when
-        # TODO 2: no parens lowercase
-        R.when(lambda _: not preserveConsecutiveUppercase, R.map(R.to_lower_case())),
+        R.when(lambda _: not preserveConsecutiveUppercase, R.map(R.to_lower_case)),
         R.map(R.capitalise),
         R.join(''),
         R.uncapitalise,

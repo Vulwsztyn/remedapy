@@ -17,7 +17,7 @@ def to_snake_case() -> Callable[[str], str]: ...
 def to_snake_case(s: str, /) -> str:
     return R.pipe(
         s,
-        R.to_lower_case(),  # TODO no parens
+        R.to_lower_case,
         R.to_words,
         R.join('_'),
         R.uncapitalise,

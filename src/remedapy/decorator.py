@@ -1,5 +1,6 @@
 import inspect
 from collections.abc import Callable
+from functools import wraps
 from typing import Any, Concatenate, ParamSpec, TypeVar
 
 DataT = TypeVar('DataT')
@@ -14,10 +15,14 @@ def make_data_last(
         1 for x in inspect.signature(f).parameters.values() if x.kind == inspect.Parameter.POSITIONAL_ONLY
     )
 
-    def inner(*args: Any, **kwargs: Any) -> R | Callable[[DataT], R]:
+    @wraps(f)
+    def inner(*args: P.args, **kwargs: P.kwargs) -> R | Callable[[DataT], R]:
         if len(args) == number_of_positional_params:
-            return f(*args, **kwargs)
-        return lambda data: f(data, *args, **kwargs)
+            return f(*args, **kwargs)  # pyright: ignore[reportUnknownVariableType, reportCallIssue]
+        elif len(args) == number_of_positional_params - 1:
+            return lambda data: f(data, *args, **kwargs)
+        else:  # pragma: no cover
+            raise ValueError(f'Unsupported number of arguments: {len(args)}')
 
     return inner  # pyright: ignore[reportReturnType]
 
