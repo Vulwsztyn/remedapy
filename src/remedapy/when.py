@@ -1,3 +1,4 @@
+import inspect
 from collections.abc import Callable
 from typing import ParamSpec, TypeVar, overload
 
@@ -13,7 +14,7 @@ P = ParamSpec('P')
 @overload
 def when(
     data: T,
-    predicate: Callable[[T], bool],
+    predicate: Callable[[T], bool] | Callable[[], bool],
     onTrue: Callable[[T], R],
     /,
 ) -> R | T: ...
@@ -21,7 +22,7 @@ def when(
 
 @overload
 def when(
-    predicate: Callable[[T], bool],
+    predicate: Callable[[T], bool] | Callable[[], bool],
     onTrue: Callable[[T], R],
     /,
 ) -> Callable[[T], R | T]: ...
@@ -30,10 +31,13 @@ def when(
 @make_data_last
 def when(
     data: T,
-    predicate: Callable[[T], bool],
+    predicate: Callable[..., bool],
     onTrue: Callable[[T], R],
     /,
 ) -> R | T:
-    if predicate(data):
+    sig = inspect.signature(predicate)
+    param_count = len(sig.parameters.values())
+    is_true = predicate(data) if param_count > 0 else predicate()  # pyright: ignore[reportCallIssue]
+    if is_true:
         return onTrue(data)
     return data

@@ -11,9 +11,8 @@ R = TypeVar('R')
 def make_data_last(
     f: Callable[Concatenate[DataT, P], R],
 ) -> Callable[Concatenate[DataT, P], R] | Callable[P, Callable[[DataT], R]]:
-    number_of_positional_params = sum(
-        1 for x in inspect.signature(f).parameters.values() if x.kind == inspect.Parameter.POSITIONAL_ONLY
-    )
+    sig = inspect.signature(f)
+    number_of_positional_params = sum(1 for x in sig.parameters.values() if x.kind == inspect.Parameter.POSITIONAL_ONLY)
 
     @wraps(f)
     def inner(*args: P.args, **kwargs: P.kwargs) -> R | Callable[[DataT], R]:
