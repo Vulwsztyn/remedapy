@@ -1,13 +1,13 @@
-import inspect
 from collections.abc import Callable
 from typing import ParamSpec, TypeVar, overload
 
+import remedapy as R
 from remedapy.decorator import make_data_last
 
 # TODO: onFalse
 
 T = TypeVar('T')
-R = TypeVar('R')
+ReturnType = TypeVar('ReturnType')
 P = ParamSpec('P')
 
 
@@ -15,29 +15,28 @@ P = ParamSpec('P')
 def when(
     data: T,
     predicate: Callable[[T], bool] | Callable[[], bool],
-    onTrue: Callable[[T], R],
+    onTrue: Callable[[T], ReturnType] | Callable[[], ReturnType],
     /,
-) -> R | T: ...
+) -> ReturnType | T: ...
 
 
 @overload
 def when(
     predicate: Callable[[T], bool] | Callable[[], bool],
-    onTrue: Callable[[T], R],
+    onTrue: Callable[[T], ReturnType] | Callable[[], ReturnType],
     /,
-) -> Callable[[T], R | T]: ...
+) -> Callable[[T], ReturnType | T]: ...
 
 
 @make_data_last
 def when(
     data: T,
     predicate: Callable[..., bool],
-    onTrue: Callable[[T], R],
+    onTrue: Callable[[T], ReturnType] | Callable[[], ReturnType],
     /,
-) -> R | T:
-    sig = inspect.signature(predicate)
-    param_count = len(sig.parameters.values())
-    is_true = predicate(data) if param_count > 0 else predicate()  # pyright: ignore[reportCallIssue]
+) -> ReturnType | T:
+    apply_to_data = R.apply(data)
+    is_true = apply_to_data(predicate)
     if is_true:
-        return onTrue(data)
+        return apply_to_data(onTrue)
     return data

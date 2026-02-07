@@ -1,10 +1,12 @@
 from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
+from .apply import apply
 from .capitalise import capitalise
 from .ceil import ceil
 from .chunk import chunk
 from .concat import concat
+from .conditional import conditional
 from .constant import constant
 from .count_by import count_by
 from .default_to import default_to
@@ -134,12 +136,14 @@ from .zip_with import zip_with
 
 __all__ = [
     'add',
+    'apply',
     'all_pass',
     'any_pass',
     'capitalise',
     'ceil',
     'chunk',
     'concat',
+    'conditional',
     'constant',
     'count_by',
     'default_to',

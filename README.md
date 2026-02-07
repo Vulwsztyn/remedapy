@@ -83,7 +83,7 @@
 
 ### Function
 
-- [ ] conditional
+- [x] conditional
 - [x] constant
 - [x] debounce - deprecated
 - [x] doNothing
