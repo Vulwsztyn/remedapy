@@ -34,6 +34,7 @@ from .flat import flat
 from .flat_map import flat_map
 from .floor import floor
 from .for_each import for_each
+from .for_each_dict import for_each_dict
 from .from_entries import from_entries
 from .from_keys import from_keys
 from .ge import ge
@@ -90,6 +91,7 @@ from .once import once
 from .only import only
 from .partial import partial
 from .partition import partition
+from .path_or import path_or
 from .pick import pick
 from .pick_by import pick_by
 from .pipe import pipe
@@ -184,6 +186,7 @@ __all__ = [
     'flat_map',
     'floor',
     'for_each',
+    'for_each_dict',
     'from_entries',
     'from_keys',
     'ge',
@@ -240,6 +243,7 @@ __all__ = [
     'only',
     'partial',
     'partition',
+    'path_or',
     'pick',
     'pick_by',
     'pipe',

@@ -140,7 +140,7 @@
 - [ ] randomInteger
 - [x] round
 - [x] subtract
-- [ ] sum
+- [x] sum
 
 ### Object
 
@@ -148,7 +148,7 @@
 - [ ] clone
 - [x] entries
 - [x] evolve
-- [ ] forEachObj
+- [x] forEachObj
 - [x] fromEntries
 - [x] fromKeys
 - [x] invert
@@ -160,7 +160,7 @@
 - [ ] objOf
 - [x] omit
 - [x] omitBy
-- [ ] pathOr
+- [x] pathOr
 - [x] pick
 - [x] pickBy
 - [x] prop

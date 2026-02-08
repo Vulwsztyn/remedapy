@@ -13,3 +13,9 @@ class Spy:
 
     def call_one_int_arg(self, x: int):
         self.calls.append((x,))
+
+    def call_int_str_arg(self, x: int, y: str):
+        self.calls.append((x, y))
+
+    def call_int_str_dict_arg(self, x: int, y: str, z: dict[str, int]):
+        self.calls.append((x, y, z))

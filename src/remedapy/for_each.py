@@ -11,6 +11,8 @@ T = TypeVar('T')
 def for_each(count: Iterable[T], fn: Callable[[], None], /) -> list[T]: ...
 
 
+# TODO: check why typing passes?
+# fix typing
 @overload
 def for_each(count: Iterable[T], fn: Callable[[T], T], /) -> list[T]: ...
 
