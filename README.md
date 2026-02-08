@@ -109,7 +109,7 @@
 - [x] isEmpty
 - [ ] isEmptyish
 - [ ] isError
-- [ ] isFunction
+- [x] isFunction - is_callable
 - [ ] isIncludedIn
 - [ ] isNonNull
 - [x] isNonNullish
@@ -158,10 +158,10 @@
 - [ ] merge
 - [ ] mergeDeep
 - [ ] objOf
-- [ ] omit
+- [x] omit
 - [ ] omitBy
 - [ ] pathOr
-- [ ] pick
+- [x] pick
 - [ ] pickBy
 - [x] prop
 - [x] pullObject

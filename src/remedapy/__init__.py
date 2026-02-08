@@ -44,6 +44,7 @@ from .intersection import intersection
 from .intersection_with import intersection_with
 from .invert import invert
 from .is_bool import is_bool
+from .is_callable import is_callable
 from .is_empty import is_empty
 from .is_even import is_even
 from .is_float import is_float
@@ -76,10 +77,12 @@ from .multiply import multiply
 from .negate import negate
 from .neq import neq
 from .nth_by import nth_by
+from .omit import omit
 from .once import once
 from .only import only
 from .partial import partial
 from .partition import partition
+from .pick import pick
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
@@ -182,6 +185,7 @@ __all__ = [
     'intersection_with',
     'invert',
     'is_bool',
+    'is_callable',
     'is_empty',
     'is_even',
     'is_float',
@@ -211,13 +215,15 @@ __all__ = [
     'mean_by',
     'merge_all',
     'multiply',
-    'neq',
     'negate',
+    'neq',
     'nth_by',
+    'omit',
     'once',
     'only',
     'partial',
     'partition',
+    'pick',
     'pipe',
     'piped',
     'prop',
