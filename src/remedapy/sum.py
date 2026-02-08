@@ -10,7 +10,7 @@ TNum = TypeVar('TNum', int, float)
 
 
 @overload
-def sum(data: Iterable[T], /) -> TNum: ...
+def sum(data: Iterable[TNum], /) -> TNum: ...
 
 
 @overload
