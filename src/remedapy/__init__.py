@@ -70,6 +70,7 @@ from .lt import lt
 from .map import map
 from .map_keys import map_keys
 from .map_to_obj import map_to_obj
+from .map_values import map_values
 from .map_with_feedback import map_with_feedback
 from .mean import mean
 from .mean_by import mean_by
@@ -214,6 +215,7 @@ __all__ = [
     'map',
     'map_keys',
     'map_to_obj',
+    'map_values',
     'map_with_feedback',
     'mean',
     'mean_by',

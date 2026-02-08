@@ -154,7 +154,7 @@
 - [x] invert
 - [x] keys
 - [x] mapKeys
-- [ ] mapValues
+- [x] mapValues
 - [x] merge
 - [x] mergeDeep
 - [ ] objOf
