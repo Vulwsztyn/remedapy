@@ -72,7 +72,9 @@ from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
 from .mean import mean
 from .mean_by import mean_by
+from .merge import merge
 from .merge_all import merge_all
+from .merge_deep import merge_deep
 from .multiply import multiply
 from .negate import negate
 from .neq import neq
@@ -213,7 +215,9 @@ __all__ = [
     'map_with_feedback',
     'mean',
     'mean_by',
+    'merge',
     'merge_all',
+    'merge_deep',
     'multiply',
     'negate',
     'neq',

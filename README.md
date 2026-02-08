@@ -155,8 +155,8 @@
 - [x] keys
 - [ ] mapKeys
 - [ ] mapValues
-- [ ] merge
-- [ ] mergeDeep
+- [x] merge
+- [x] mergeDeep
 - [ ] objOf
 - [x] omit
 - [ ] omitBy
