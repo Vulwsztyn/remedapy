@@ -73,6 +73,7 @@ from .mean import mean
 from .mean_by import mean_by
 from .merge_all import merge_all
 from .multiply import multiply
+from .negate import negate
 from .neq import neq
 from .nth_by import nth_by
 from .once import once
@@ -136,9 +137,9 @@ from .zip_with import zip_with
 
 __all__ = [
     'add',
-    'apply',
     'all_pass',
     'any_pass',
+    'apply',
     'capitalise',
     'ceil',
     'chunk',
@@ -211,6 +212,7 @@ __all__ = [
     'merge_all',
     'multiply',
     'neq',
+    'negate',
     'nth_by',
     'once',
     'only',

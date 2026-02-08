@@ -99,7 +99,7 @@
 
 ### Guard
 
-- [] hasSubObject
+- [ ] hasSubObject
 - [x] isArray
 - [ ] isBigInt
 - [x] isBoolean
