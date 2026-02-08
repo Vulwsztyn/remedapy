@@ -162,7 +162,7 @@
 - [ ] omitBy
 - [ ] pathOr
 - [x] pick
-- [ ] pickBy
+- [x] pickBy
 - [x] prop
 - [x] pullObject
 - [x] set

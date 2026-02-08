@@ -87,6 +87,7 @@ from .only import only
 from .partial import partial
 from .partition import partition
 from .pick import pick
+from .pick_by import pick_by
 from .pipe import pipe
 from .piped import piped
 from .prop import prop
@@ -232,6 +233,7 @@ __all__ = [
     'partial',
     'partition',
     'pick',
+    'pick_by',
     'pipe',
     'piped',
     'prop',

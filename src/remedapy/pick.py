@@ -8,7 +8,7 @@ T = TypeVar('T')
 
 
 @overload
-def pick(data: dict[Key, T], /, keys: Iterable[Key]) -> dict[Key, T]: ...
+def pick(data: dict[Key, T], keys: Iterable[Key], /) -> dict[Key, T]: ...
 
 
 @overload
