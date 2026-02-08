@@ -5,6 +5,7 @@ from .apply import apply
 from .capitalise import capitalise
 from .ceil import ceil
 from .chunk import chunk
+from .clamp import clamp
 from .concat import concat
 from .conditional import conditional
 from .constant import constant
@@ -35,6 +36,7 @@ from .for_each import for_each
 from .from_entries import from_entries
 from .from_keys import from_keys
 from .ge import ge
+from .get import get
 from .group_by import group_by
 from .group_by_prop import group_by_prop
 from .gt import gt
@@ -151,6 +153,7 @@ __all__ = [
     'capitalise',
     'ceil',
     'chunk',
+    'clamp',
     'concat',
     'conditional',
     'constant',
@@ -181,6 +184,7 @@ __all__ = [
     'from_entries',
     'from_keys',
     'ge',
+    'get',
     'group_by',
     'group_by_prop',
     'gt',

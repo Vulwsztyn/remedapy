@@ -129,7 +129,7 @@
 
 - [x] add
 - [x] ceil
-- [ ] clamp
+- [x] clamp
 - [ ] divide
 - [x] floor
 - [x] mean
