@@ -68,6 +68,7 @@ from .le import le
 from .length import length
 from .lt import lt
 from .map import map
+from .map_keys import map_keys
 from .map_to_obj import map_to_obj
 from .map_with_feedback import map_with_feedback
 from .mean import mean
@@ -211,6 +212,7 @@ __all__ = [
     'length',
     'lt',
     'map',
+    'map_keys',
     'map_to_obj',
     'map_with_feedback',
     'mean',

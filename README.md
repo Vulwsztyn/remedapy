@@ -153,7 +153,7 @@
 - [x] fromKeys
 - [x] invert
 - [x] keys
-- [ ] mapKeys
+- [x] mapKeys
 - [ ] mapValues
 - [x] merge
 - [x] mergeDeep
