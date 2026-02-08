@@ -6,7 +6,8 @@ class TestForEach:
     def test_data_first(self):
         # R.for_each(data, callbackfn)
         spy = Spy()
-        assert R.for_each([1, 2, 3], spy) == [1, 2, 3]
+        x: list[int] = R.for_each([1, 2, 3], spy)
+        assert x == [1, 2, 3]
         assert spy.calls == [(1,), (2,), (3,)]
         spy = Spy()
         R.for_each([1, 2, 3], spy.call_no_args)

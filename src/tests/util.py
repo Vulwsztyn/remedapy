@@ -5,10 +5,10 @@ class Spy:
     def __init__(self):
         self.calls: list[tuple[Any, ...]] = []
 
-    def __call__(self, *args: Any):
+    def __call__(self, *args: Any) -> None:
         self.calls.append(args)
 
-    def call_no_args(self):
+    def call_no_args(self) -> None:
         self.calls.append(())
 
     def call_one_int_arg(self, x: int):

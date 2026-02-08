@@ -1,6 +1,6 @@
 import inspect
 from collections.abc import Callable, Iterable
-from typing import TypeVar, cast, overload
+from typing import Any, TypeVar, cast, overload
 
 from .decorator import make_data_last
 
@@ -8,21 +8,19 @@ T = TypeVar('T')
 
 
 @overload
-def for_each(count: Iterable[T], fn: Callable[[], None], /) -> list[T]: ...
-
-
-# TODO: check why typing passes?
-# fix typing
-@overload
-def for_each(count: Iterable[T], fn: Callable[[T], T], /) -> list[T]: ...
+def for_each(count: Iterable[T], fn: Callable[[], Any], /) -> list[T]: ...
 
 
 @overload
-def for_each(fn: Callable[[], T], /) -> Callable[[Iterable[T]], list[T]]: ...
+def for_each(count: Iterable[T], fn: Callable[[T], Any], /) -> list[T]: ...
 
 
 @overload
-def for_each(fn: Callable[[T], None], /) -> Callable[[Iterable[T]], list[T]]: ...
+def for_each(fn: Callable[[], Any], /) -> Callable[[Iterable[T]], list[T]]: ...
+
+
+@overload
+def for_each(fn: Callable[[T], Any], /) -> Callable[[Iterable[T]], list[T]]: ...
 
 
 # TODO: index and whole array?
