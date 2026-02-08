@@ -85,6 +85,7 @@ from .negate import negate
 from .neq import neq
 from .nth_by import nth_by
 from .omit import omit
+from .omit_by import omit_by
 from .once import once
 from .only import only
 from .partial import partial
@@ -234,6 +235,7 @@ __all__ = [
     'neq',
     'nth_by',
     'omit',
+    'omit_by',
     'once',
     'only',
     'partial',

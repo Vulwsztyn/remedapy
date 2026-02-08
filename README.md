@@ -147,7 +147,7 @@
 - [ ] addProp
 - [ ] clone
 - [x] entries
-- [ ] evolve
+- [x] evolve
 - [ ] forEachObj
 - [x] fromEntries
 - [x] fromKeys
@@ -159,7 +159,7 @@
 - [x] mergeDeep
 - [ ] objOf
 - [x] omit
-- [ ] omitBy
+- [x] omitBy
 - [ ] pathOr
 - [x] pick
 - [x] pickBy
