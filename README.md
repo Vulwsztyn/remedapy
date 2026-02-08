@@ -1,4 +1,7 @@
-# TODO
+# Remedapy
+
+![pipeline status](https://ci.codeberg.org/api/badges/16271/status.svg
+)
 
 ## Misc
 
