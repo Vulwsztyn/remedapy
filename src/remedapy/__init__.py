@@ -22,6 +22,7 @@ from .drop_while import drop_while
 from .ends_with import ends_with
 from .entries import entries
 from .eq import eq
+from .evolve import evolve
 from .filter import filter
 from .find import find
 from .find_index import find_index
@@ -170,6 +171,7 @@ __all__ = [
     'ends_with',
     'entries',
     'eq',
+    'evolve',
     'filter',
     'find',
     'find_index',

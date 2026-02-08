@@ -137,7 +137,6 @@ class TestCopiedFromTypeFest:
         ],
     )
     def test_normalization_doesnt_matter(self, normalisation: 'unicodedata._NormalizationForm'):  # pyright: ignore[reportPrivateUsage]
-
         data = 'caféWorld'
         normalized = unicodedata.normalize(normalisation, data)
         assert R.to_words(normalized) == [normalized]
