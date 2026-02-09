@@ -4,9 +4,7 @@ from typing import Any, TypeVar, overload
 from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
-
-
-# TODO: filter on array of ints with this should return array of ints
+TNum = TypeVar('TNum', int, float)
 
 
 @overload

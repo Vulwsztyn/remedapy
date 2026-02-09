@@ -20,3 +20,11 @@ class TestWhen:
         assert x1 == 4
         x2 = fn(5)
         assert x2 == 6
+
+    def test_typing(self):
+        # TODO: research if it is possible to make pyright properly infer the return type
+        fn = R.when(R.gt(3), R.identity, on_false=R.identity)
+        x1: int | float = fn(1)  # TODO: this should be int
+        assert x1 == 1
+        x2: int | float = fn(3.5)  # TODO: this should be float
+        assert x2 == 3.5

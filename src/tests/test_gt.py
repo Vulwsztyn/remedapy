@@ -1,3 +1,5 @@
+from collections.abc import Callable
+
 import remedapy as R
 
 
@@ -12,3 +14,5 @@ class TestGt:
         assert R.gt(5)(10)
         assert not R.gt(11)(10)
         assert list(R.map([1, 2, 3, 4], R.gt(2))) == [False, False, True, True]
+        fn: Callable[[int | float], bool] = R.gt(2)
+        assert fn(3)
