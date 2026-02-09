@@ -1,8 +1,6 @@
 from collections.abc import Callable
 from typing import TypeVar, overload
 
-from remedapy.decorator import make_data_last
-
 T = TypeVar('T')
 
 
@@ -14,6 +12,20 @@ def negate(fn: Callable[[T], bool], /) -> Callable[[T], bool]: ...
 def negate(data: T, fn: Callable[[T], bool], /) -> bool: ...
 
 
-@make_data_last
-def negate(data: T, fn: Callable[[T], bool], /) -> bool:
-    return not fn(data)
+@overload
+def negate(data: bool, /) -> bool: ...
+
+
+@overload
+def negate() -> Callable[[bool], bool]: ...
+
+
+def negate(data: T | Callable[[T], bool] | None = None, fn: Callable[[T], bool] | None = None, /):  # pyright: ignore
+    if fn is None:
+        if data is None:
+            return lambda x: not x  # pyright: ignore
+        elif isinstance(data, Callable):
+            return lambda x: not data(x)  # pyright: ignore
+        else:
+            return not data
+    return not fn(data)  # pyright: ignore
