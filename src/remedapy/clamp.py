@@ -34,9 +34,6 @@ def clamp(*, min: int | float) -> Callable[[int | float], int | float]: ...
 def clamp(*, max: int | float) -> Callable[[int | float], int | float]: ...
 
 
-# TODO: float (everything can be float, sicne ints will catch upper)
-
-
 def clamp(*args: int | float, **kwargs: int | float) -> int | float | Callable[[int | float], int | float]:  # pyright: ignore[reportInconsistentOverload]
     if len(args) == 2 and not kwargs:
         return lambda x: clamp(x, *args)
