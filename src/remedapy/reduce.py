@@ -4,25 +4,24 @@ from typing import TypeVar, overload
 from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
-U = TypeVar('U')
 
 
 @overload
-def reduce(data: Iterable[T], callbackfn: Callable[[U, T], U], initial_value: U, /) -> U: ...
+def reduce(data: Iterable[T], callbackfn: Callable[[T, T], T], /) -> T: ...
 
 
 @overload
-def reduce(callbackfn: Callable[[U, T], U], initial_value: U, /) -> Callable[[Iterable[T]], U]: ...
+def reduce(callbackfn: Callable[[T, T], T], /) -> Callable[[Iterable[T]], T]: ...
 
 
-# TODO: I think rename to fold and remove initial from here
 @make_data_last
 def reduce(
     data: Iterable[T],
-    callbackfn: Callable[[U, T], U],
-    initial_value: U,
+    callbackfn: Callable[[T, T], T],
     /,
-) -> U:
-    for item in data:
+) -> T:
+    it = iter(data)
+    initial_value = next(it)
+    for item in it:
         initial_value = callbackfn(initial_value, item)
     return initial_value

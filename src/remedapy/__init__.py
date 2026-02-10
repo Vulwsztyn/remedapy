@@ -33,6 +33,7 @@ from .first_by import first_by
 from .flat import flat
 from .flat_map import flat_map
 from .floor import floor
+from .fold import fold
 from .for_each import for_each
 from .for_each_dict import for_each_dict
 from .from_entries import from_entries
@@ -185,6 +186,7 @@ __all__ = [
     'flat',
     'flat_map',
     'floor',
+    'fold',
     'for_each',
     'for_each_dict',
     'from_entries',
