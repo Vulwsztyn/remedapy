@@ -16,7 +16,7 @@ class TestWhen:
         x = R.pipe(None, R.when(R.is_none, R.constant(42)))
         assert x == 42
         fn = R.when(R.gt(3), R.add(1), on_false=R.multiply(2))
-        x1 = fn(2)  # TODO: should be int
+        x1 = fn(2)  # this should be int
         assert x1 == 4
         x2 = fn(5)
         assert x2 == 6
