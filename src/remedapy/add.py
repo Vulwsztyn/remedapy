@@ -36,4 +36,28 @@ def add(
     b: Any,
     /,
 ) -> Any:
+    """Add two numbers.
+
+    Parameters
+    ----------
+    a : float
+        First number.
+    b : float
+        Second number.
+
+    Returns
+    -------
+    float
+        Sum of a and b.
+
+    Examples
+    --------
+    >>> R.add(2, 3)
+    5
+    >>> R.add(-1, 1)
+    0
+    >>> R.add(0.1, 0.2) # doctest: +ELLIPSIS
+    0.3...
+
+    """
     return a + b
