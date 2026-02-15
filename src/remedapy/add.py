@@ -60,6 +60,8 @@ def add(
     Data last:
     >>> R.add(3)(2)
     5
+    >>> R.add(0.1)(0.2)
+    0.3...
 
     """
     return a + b
