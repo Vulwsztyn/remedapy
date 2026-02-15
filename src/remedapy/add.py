@@ -39,6 +39,8 @@ def add(
     """
     Adds two numbers.
 
+    Alias for `operator.add` (+) - `__add__` magic method.
+
     Parameters
     ----------
     a : int | float | T

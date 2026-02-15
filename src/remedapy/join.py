@@ -28,9 +28,9 @@ def join(
     Parameters
     ----------
     data : iterable
-        Iterable to join.
+        Iterable to join (positional-only).
     glue : str
-        Glue string.
+        Glue string (positional-only).
 
     Returns
     -------

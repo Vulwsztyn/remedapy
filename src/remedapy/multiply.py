@@ -22,10 +22,43 @@ def multiply(a: int, b: TNum, /) -> TNum: ...
 def multiply(a: TNum, b: int, /) -> TNum: ...
 
 
+# TODO: string times number
+# TODO: list times number
+# TODO: T times T
 @make_data_last
 def multiply(
     a: int | float,
     b: int | float,
     /,
 ) -> int | float | Callable[[int | float], int | float] | Callable[[TNum], TNum]:
+    """
+    Multiplies two numbers.
+
+    Alias for `operator.mul` (*) - `__mul__` magic method.
+
+    Parameters
+    ----------
+    a : int | float | T
+        First thing (positional-only).
+    b : int | float | T
+        Second thing (positional-only).
+
+    Returns
+    -------
+    int | float | str | result of multiplying T by T
+        Product of a and b.
+
+    Examples
+    --------
+    Data first:
+    >>> R.multiply(2, 3)
+    6
+
+    Data last:
+    >>> R.multiply(3)(2)
+    6
+    >>> R.multiply(0.1)(0.2)
+    0.02...
+
+    """
     return a * b

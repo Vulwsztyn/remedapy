@@ -88,7 +88,6 @@ NOT_DOCSTRINGED = {
     'merge',
     'merge_all',
     'merge_deep',
-    'multiply',
     'negate',
     'neq',
     'nth_by',
@@ -171,6 +170,5 @@ class TestDoctests:
         results = doctest.testfile(path, module_relative=False, extraglobs={'R': R}, optionflags=doctest.ELLIPSIS)
         assert results.attempted > 0
         if results.failed:
-            # easier to breakpoint here
-            raise AssertionError(results)
+            assert not results.failed
         print(R.__all__)
