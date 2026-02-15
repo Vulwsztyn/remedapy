@@ -126,7 +126,6 @@ NOT_DOCSTRINGED = {
     'split_at',
     'split_when',
     'starts_with',
-    'sum',
     'sum_by',
     'swap_indices',
     'swap_props',
