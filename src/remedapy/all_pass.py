@@ -17,6 +17,11 @@ def all_pass(
     fns: Iterable[Callable[[T], bool]] | None = None,
     /,
 ) -> bool | Callable[[T], bool]:
+    """
+    Determines whether all predicates return true for the input data.
+
+    TODO.
+    """
     if fns is None:
         data = cast(Iterable[Callable[[T], bool]], data)
         return lambda value: all_pass(value, data)
