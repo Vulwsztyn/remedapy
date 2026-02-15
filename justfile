@@ -30,4 +30,7 @@ fix: format (isort "--fix") (lint "--fix") pyright
 check: format isort lint pyright
 
 how_many_more:
+    python -c "exec(open('./src/tests/test_doctest.py').read()); print(len(NOT_DOCSTRINGED))"
+
+how_many_more_old:
     grep -n "^\s*- \[ \]" README.md | wc -l

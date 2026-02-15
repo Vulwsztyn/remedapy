@@ -3,11 +3,11 @@ from typing import TypeVar, overload
 
 from remedapy.decorator import make_data_last
 
-TNum = TypeVar('TNum', int, float)
+MuliplyableByInt = TypeVar('MuliplyableByInt', int, float, str)
 
 
 @overload
-def multiply(a: int, /) -> Callable[[TNum], TNum]: ...
+def multiply(a: int, /) -> Callable[[MuliplyableByInt], MuliplyableByInt]: ...
 
 
 @overload
@@ -15,11 +15,15 @@ def multiply(a: float, /) -> Callable[[int | float], float]: ...
 
 
 @overload
-def multiply(a: int, b: TNum, /) -> TNum: ...
+def multiply(a: int, b: int, /) -> int: ...
 
 
 @overload
-def multiply(a: TNum, b: int, /) -> TNum: ...
+def multiply(a: int | float, b: int | float, /) -> float: ...
+
+
+@overload
+def multiply(a: int, b: str, /) -> str: ...
 
 
 # TODO: string times number
@@ -30,7 +34,7 @@ def multiply(
     a: int | float,
     b: int | float,
     /,
-) -> int | float | Callable[[int | float], int | float] | Callable[[TNum], TNum]:
+) -> int | float | Callable[[int | float], int | float] | Callable[[MuliplyableByInt], MuliplyableByInt]:
     """
     Multiplies two numbers.
 
