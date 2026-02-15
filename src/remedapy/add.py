@@ -36,28 +36,30 @@ def add(
     b: Any,
     /,
 ) -> Any:
-    """Add two numbers.
+    """
+    Adds two numbers.
 
     Parameters
     ----------
-    a : float
-        First number.
-    b : float
-        Second number.
+    a : int | float | T
+        First thing (positional-only).
+    b : int | float | T
+        Second thing (positional-only).
 
     Returns
     -------
-    float
+    int | float | result of adding T to T
         Sum of a and b.
 
     Examples
     --------
+    Data first:
     >>> R.add(2, 3)
     5
-    >>> R.add(-1, 1)
-    0
-    >>> R.add(0.1, 0.2) # doctest: +ELLIPSIS
-    0.3...
+
+    Data last:
+    >>> R.add(3)(2)
+    5
 
     """
     return a + b

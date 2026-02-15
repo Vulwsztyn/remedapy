@@ -73,7 +73,6 @@ NOT_DOCSTRINGED = {
     'is_subset',
     'is_superset',
     'is_truthy',
-    'join',
     'keys',
     'last',
     'le',
@@ -171,5 +170,7 @@ class TestDoctests:
         path = str(Path(__file__).parent.parent / 'remedapy' / f'{fn}.py')
         results = doctest.testfile(path, module_relative=False, extraglobs={'R': R}, optionflags=doctest.ELLIPSIS)
         assert results.attempted > 0
-        assert results.failed == 0
+        if results.failed:
+            # easier to breakpoint here
+            raise AssertionError(results)
         print(R.__all__)
