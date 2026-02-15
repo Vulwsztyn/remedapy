@@ -6,7 +6,6 @@ import pytest
 import remedapy as R
 
 NOT_DOCSTRINGED = {
-    'all_pass',
     'any_pass',
     'apply',
     'capitalise',

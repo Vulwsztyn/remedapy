@@ -50,6 +50,7 @@ from .intersection_with import intersection_with
 from .invert import invert
 from .is_bool import is_bool
 from .is_callable import is_callable
+from .is_divisible_by import is_divisible_by
 from .is_empty import is_empty
 from .is_even import is_even
 from .is_float import is_float
@@ -82,6 +83,7 @@ from .mean_by import mean_by
 from .merge import merge
 from .merge_all import merge_all
 from .merge_deep import merge_deep
+from .mod import mod
 from .multiply import multiply
 from .negate import negate
 from .neq import neq
@@ -203,6 +205,7 @@ __all__ = [
     'invert',
     'is_bool',
     'is_callable',
+    'is_divisible_by',
     'is_empty',
     'is_even',
     'is_float',
@@ -235,6 +238,7 @@ __all__ = [
     'merge',
     'merge_all',
     'merge_deep',
+    'mod',
     'multiply',
     'negate',
     'neq',
