@@ -83,4 +83,28 @@ def to_words() -> Callable[[str], list[str]]: ...
 
 @make_data_last
 def to_words(s: str, /) -> list[str]:
+    """
+    Split sting into words.
+
+    Parameters
+    ----------
+    s : str
+        String to split (positional-only).
+
+    Returns
+    -------
+    list[str]
+        List of words.
+
+    Examples
+    --------
+    Data first:
+    >>> R.to_words('is_string-CamelCase')
+    ['is', 'string', 'Camel', 'Case']
+
+    Data last:
+    >>> R.to_words()('is_string-CamelCase')
+    ['is', 'string', 'Camel', 'Case']
+
+    """
     return _words(s)
