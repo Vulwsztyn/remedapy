@@ -34,7 +34,6 @@ NOT_DOCSTRINGED = {
     'first_by',
     'flat',
     'flat_map',
-    'floor',
     'fold',
     'for_each',
     'for_each_dict',
