@@ -140,7 +140,6 @@ NOT_DOCSTRINGED = {
     'to_upper_case',
     'to_words',
     'truncate',
-    'uncapitalise',
     'unique',
     'unique_by',
     'unique_with',
