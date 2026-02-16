@@ -14,6 +14,9 @@ class TestCeil:
         assert y == 10
         x = R.ceil(1.3, 1)
         assert x == 1.3
+        x = R.ceil(10, -1)
+        assert x == 10
+        assert isinstance(x, int)
 
     def test_data_last(self):
         # R.ceil(precision)(value);

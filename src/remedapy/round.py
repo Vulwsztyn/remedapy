@@ -2,7 +2,7 @@ from collections.abc import Callable
 from typing import TypeVar, overload
 
 from remedapy.decorator import make_data_last
-from remedapy.util import NonNegativeInt
+from remedapy.util import NonPositiveInt
 
 TNum = TypeVar('TNum', int, float)
 
@@ -10,7 +10,7 @@ real_round = round
 
 
 @overload
-def round(roundend: NonNegativeInt, /) -> Callable[[int | float], int]: ...
+def round(roundend: NonPositiveInt, /) -> Callable[[int | float], int]: ...
 
 
 @overload
@@ -18,7 +18,7 @@ def round(roundend: int, /) -> Callable[[TNum], TNum]: ...
 
 
 @overload
-def round(value: int | float, roundend: NonNegativeInt, /) -> int: ...
+def round(value: int | float, roundend: NonPositiveInt, /) -> int: ...
 
 
 @overload
