@@ -53,7 +53,6 @@ NOT_DOCSTRINGED = {
     'is_empty',
     'is_even',
     'is_float',
-    'is_int',
     'is_list',
     'is_none',
     'is_number',
