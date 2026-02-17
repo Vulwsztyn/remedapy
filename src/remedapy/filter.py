@@ -1,12 +1,63 @@
 import inspect
 from collections.abc import Callable, Iterable, Sequence
-from typing import TypeVar, cast, overload
+from typing import TypeGuard, TypeVar, cast, overload
+
+from typing_extensions import TypeIs
 
 from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
+U = TypeVar('U')
 
 
+# TypeIs overloads:
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T], TypeIs[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T, int], TypeIs[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T, int, Sequence[T]], TypeIs[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(predicate: Callable[[T], TypeIs[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+
+
+@overload
+def filter(predicate: Callable[[T, int], TypeIs[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+
+
+@overload
+def filter(predicate: Callable[[T, int, Sequence[T]], TypeIs[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+# End of TypeIs overloads.
+# TypeGuard overloads:
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T], TypeGuard[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T, int], TypeGuard[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(data: Iterable[T], predicate: Callable[[T, int, Sequence[T]], TypeGuard[U]], /) -> Iterable[U]: ...
+
+
+@overload
+def filter(predicate: Callable[[T], TypeGuard[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+
+
+@overload
+def filter(predicate: Callable[[T, int], TypeGuard[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+
+
+@overload
+def filter(predicate: Callable[[T, int, Sequence[T]], TypeGuard[U]], /) -> Callable[[Iterable[T]], Iterable[U]]: ...
+# End of TypeGuard overloads.
 @overload
 def filter(data: Iterable[T], predicate: Callable[[T], bool], /) -> Iterable[T]: ...
 

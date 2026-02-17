@@ -49,7 +49,6 @@ NOT_DOCSTRINGED = {
     'intersection',
     'intersection_with',
     'invert',
-    'is_bool',
     'is_callable',
     'is_empty',
     'is_even',
