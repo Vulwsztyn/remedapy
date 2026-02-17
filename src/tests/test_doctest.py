@@ -61,7 +61,6 @@ NOT_DOCSTRINGED = {
     'is_proper_superset',
     'is_sequence',
     'is_sized',
-    'is_string',
     'is_subset',
     'is_superset',
     'is_truthy',
