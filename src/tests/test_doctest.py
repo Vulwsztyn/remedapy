@@ -8,7 +8,6 @@ import remedapy as R
 NOT_DOCSTRINGED = {
     'conditional',
     'count_by',
-    'default_to',
     'difference',
     'difference_with',
     'do_nothing',
