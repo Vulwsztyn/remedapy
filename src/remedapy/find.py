@@ -47,7 +47,7 @@ def find(iterable: Iterable[T], predicate: Callable[[T], bool], /):
     Data last:
     >>> R.find(R.is_even)([1, 3, 4, 6])
     4
-    >>> R.pipe([1, 2, 3, 4, 3, 2, 1], R.find(R.is_even))
+    >>> R.pipe([1, 2, 3, 4, 3, 8, 1], R.find(R.is_even))
     2
 
     """

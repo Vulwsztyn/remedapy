@@ -19,8 +19,6 @@ NOT_DOCSTRINGED = {
     'entries',
     'evolve',
     'filter',
-    'find_last',
-    'find_last_index',
     'first',
     'first_by',
     'flat',
