@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 import argparse
 import ast
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Iterable
 
 
 def _indent_lines(lines: Iterable[str], indent: int) -> str:
