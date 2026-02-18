@@ -110,7 +110,6 @@ NOT_DOCSTRINGED = {
     'sum_by',
     'swap_indices',
     'swap_props',
-    'take',
     'take_first_by',
     'take_last',
     'take_last_while',
