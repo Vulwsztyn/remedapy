@@ -4,6 +4,7 @@ from typing import TypeVar, overload
 import remedapy as R
 
 TNum = TypeVar('TNum', int, float)
+T = TypeVar('T')
 
 
 @overload
@@ -32,6 +33,20 @@ def clamp(min: int | float, max: int | float, /) -> Callable[[int | float], int 
 def clamp(*, min: int | float) -> Callable[[int | float], int | float]: ...
 @overload
 def clamp(*, max: int | float) -> Callable[[int | float], int | float]: ...
+
+
+@overload
+def clamp(value: T, /, min: T, max: T) -> T: ...
+@overload
+def clamp(value: T, /, *, max: T) -> T: ...
+@overload
+def clamp(value: T, /, *, min: T) -> T: ...
+@overload
+def clamp(min: T, max: T, /) -> Callable[[T], T]: ...
+@overload
+def clamp(*, min: T) -> Callable[[T], T]: ...
+@overload
+def clamp(*, max: T) -> Callable[[T], T]: ...
 
 
 def clamp(*args: int | float, **kwargs: int | float) -> int | float | Callable[[int | float], int | float]:  # pyright: ignore[reportInconsistentOverload]  # noqa: D417
