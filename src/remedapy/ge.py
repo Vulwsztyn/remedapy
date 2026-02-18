@@ -28,4 +28,40 @@ def ge(
     b: Any,
     /,
 ) -> Any:
+    """
+    Compares two values and returns True if the first is greater than or equal to the second.
+
+    Alias for `operator.ge` (<=) - `__ge__` magic method.
+
+    Parameters
+    ----------
+    a : int | float | T
+        First thing (positional-only).
+    b : int | float | T
+        Second thing (positional-only).
+
+    Returns
+    -------
+    bool
+        True if a is greater than or equal to b, False otherwise.
+
+    Examples
+    --------
+    Data first:
+    >>> R.ge(2, 3)
+    False
+    >>> R.ge(3, 3)
+    True
+    >>> R.ge(4, 3)
+    True
+
+    Data last:
+    >>> R.ge(3)(2)
+    False
+    >>> R.ge(3)(3)
+    True
+    >>> R.ge(3)(5)
+    True
+
+    """
     return a >= b
