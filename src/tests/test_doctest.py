@@ -19,7 +19,6 @@ NOT_DOCSTRINGED = {
     'entries',
     'evolve',
     'filter',
-    'find_index',
     'find_last',
     'find_last_index',
     'first',
@@ -135,4 +134,3 @@ class TestDoctests:
         assert results.attempted > 0
         if results.failed:
             assert not results.failed
-        print(R.__all__)

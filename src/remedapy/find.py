@@ -31,7 +31,7 @@ def find(iterable: Iterable[T], predicate: Callable[[T], bool], /):
     Returns
     -------
     T | None
-        First element of the iterable that satisfies the predicate.
+        First element of the iterable that satisfies the predicate or None.
 
     Examples
     --------
@@ -42,6 +42,7 @@ def find(iterable: Iterable[T], predicate: Callable[[T], bool], /):
     4
     >>> R.find([1, 3, 4, 6], lambda x: 1 < x < 4)
     3
+    >>> R.find([1, 3, 4, 6], lambda x: x > 8)
 
     Data last:
     >>> R.find(R.is_even)([1, 3, 4, 6])
