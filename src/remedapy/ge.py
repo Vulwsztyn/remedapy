@@ -31,7 +31,7 @@ def ge(
     """
     Compares two values and returns True if the first is greater than or equal to the second.
 
-    Alias for `operator.ge` (<=) - `__ge__` magic method.
+    Alias for `operator.ge` (>=) - `__ge__` magic method.
 
     Parameters
     ----------
