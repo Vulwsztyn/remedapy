@@ -44,7 +44,6 @@ def take_while(iterable: Iterable[T], predicate: Callable[[T], bool], /) -> Iter
     [1, 2, 3]
 
     """
-    iterable = iter(iterable)
     for x in iterable:
         if predicate(x):
             yield x

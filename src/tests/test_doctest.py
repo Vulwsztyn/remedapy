@@ -13,7 +13,6 @@ NOT_DOCSTRINGED = {
     'difference',
     'difference_with',
     'do_nothing',
-    'drop',
     'drop_first_by',
     'drop_last',
     'drop_last_while',
