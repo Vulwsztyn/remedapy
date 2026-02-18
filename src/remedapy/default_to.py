@@ -1,7 +1,7 @@
 from collections.abc import Callable
 from typing import TypeVar, overload
 
-from remedapy.local_types import NotSet
+from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
 Fallback = TypeVar('Fallback')
@@ -15,11 +15,12 @@ def default_to(data: T | None, fallback: Fallback, /) -> T | Fallback: ...
 def default_to(fallback: Fallback, /) -> Callable[[T | None], T | Fallback]: ...
 
 
+@make_data_last
 def default_to(
-    value: T | None | Fallback,
-    fallback: Fallback = NotSet,
+    value: T | None,
+    fallback: Fallback,
     /,
-) -> T | Fallback | Callable[[T | None], T | Fallback]:
+) -> T | Fallback:
     """
     Given two values, returns the first if it is not None, otherwise the second.
 
@@ -50,8 +51,4 @@ def default_to(
     'world'
 
     """
-    if fallback is NotSet:
-        return lambda x: default_to(x, value)  # pyright: ignore[reportReturnType]
-    data = value
-    fallback = fallback
-    return data if data is not None else fallback
+    return value if value is not None else fallback
