@@ -41,6 +41,12 @@ explicit = true
 typeCheckingMode = "strict"
 reportImplicitOverride = true
 
+
+[tool.coverage.report]
+exclude_also = [
+    "def __repr__",
+]
+
 [tool.ruff]
 # https://docs.astral.sh/ruff/configuration/
 exclude = [

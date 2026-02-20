@@ -1,24 +1,24 @@
 from collections.abc import Callable, Iterable
-from typing import TYPE_CHECKING, TypeVar, overload
+from typing import TypeVar, overload
+
+from remedapy.local_types import SupportsGtLt
+from remedapy.util import LeaftistHeapNode, heap_maybe_insert, heap_to_list, heapify
 
 from .decorator import make_data_last
-
-if TYPE_CHECKING:
-    from _typeshed import SupportsRichComparison
 
 T = TypeVar('T')
 
 
 @overload
-def take_first_by(it: Iterable[T], n: int, fn: Callable[[T], 'SupportsRichComparison'], /) -> Iterable[T]: ...
+def take_first_by(it: Iterable[T], n: int, fn: Callable[[T], SupportsGtLt], /) -> list[T]: ...
 
 
 @overload
-def take_first_by(n: int, fn: Callable[[T], 'SupportsRichComparison'], /) -> Callable[[Iterable[T]], Iterable[T]]: ...
+def take_first_by(n: int, fn: Callable[[T], SupportsGtLt], /) -> Callable[[Iterable[T]], list[T]]: ...
 
 
 @make_data_last
-def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], 'SupportsRichComparison'], /) -> Iterable[T]:
+def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], SupportsGtLt], /) -> list[T]:
     """
     Yields the first n elements of the iterable, if sorted by the function provided.
 
@@ -28,7 +28,7 @@ def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], 'Suppor
         Input iterable (positional-only).
     n : int
         Number of elements to yield (positional-only).
-    function: Callable[[T], 'SupportsRichComparison']
+    function: Callable[[T], SupportsGtLt]
         Function to sort the iterable by (positional-only).
 
     Returns
@@ -40,15 +40,20 @@ def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], 'Suppor
     --------
     Data first:
     >>> list(R.take_first_by(['aa', 'aaaa', 'a', 'aaa'], 2, R.length))
-    ['a', 'aa']
+    ['aa', 'a']
 
     Data last:
     >>> list(R.pipe(['aa', 'aaaa', 'a', 'aaa'], R.take_first_by(2, R.length)))
-    ['a', 'aa']
+    ['aa', 'a']
 
     """
-    # TODO: profile and optimise if accumulating the first n values is faster
-    for i, x in enumerate(sorted(iterable, key=function)):
-        if i >= n:
-            break
-        yield x
+    iterable_ = iter(iterable)
+    original_heap: list[T] = []
+    for _ in range(n):
+        original_heap.append(next(iterable_))
+    heap = heapify(original_heap, function)
+    if heap is None:
+        return []
+    for i, x in enumerate(iterable_, n):
+        heap = heap_maybe_insert(heap, LeaftistHeapNode(value=x, key=function(x), index=i))
+    return heap_to_list(heap)
