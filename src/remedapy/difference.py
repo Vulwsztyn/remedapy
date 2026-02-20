@@ -2,6 +2,8 @@ from collections import Counter
 from collections.abc import Callable, Iterable
 from typing import TypeVar, overload
 
+from remedapy.decorator import make_data_last
+
 T = TypeVar('T')
 
 
@@ -33,9 +35,10 @@ def difference_helper(
             yield i
 
 
+@make_data_last
 def difference(
     iterable: Iterable[T],
-    other: Iterable[T] | None = None,
+    other: Iterable[T],
     /,
 ) -> Iterable[T] | Callable[[Iterable[T]], Iterable[T]]:
     """
@@ -71,6 +74,4 @@ def difference(
     [1, 2, 2]
 
     """
-    if other is None:
-        return lambda x: difference_helper(x, iterable)  # pyright: ignore[reportUnknownVariableType, reportUnknownArgumentType, reportUnknownLambdaType]
     return difference_helper(iterable, other)
