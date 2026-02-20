@@ -20,10 +20,48 @@ def slice_string(start: int, /) -> Callable[[str], str]: ...
 
 
 @singledispatch
-def slice_string(s: str, start: int, end: int | None = None, /) -> str:
+def slice_string(string: str, start: int, end: int | None = None, /) -> str:
+    """
+    Given a string and start and end index returns a string from the start index to the end index.
+
+    Alias to string[start:end].
+
+    Start index is inclusive, end index is exclusive.
+
+    End is optional if not provided returns the string from start to the end of the string given.
+
+    Parameters
+    ----------
+    string : str
+        Input string (positional-only).
+    start : int
+        Start index (positional-only).
+    end : int, optional
+        End index (positional-only).
+
+    Returns
+    -------
+    str
+        String from the start index to the end index.
+
+    Examples
+    --------
+    Data first:
+    >>> R.slice_string('abcdefghijkl', 1)
+    'bcdefghijkl'
+    >>> R.slice_string('abcdefghijkl', 4, 7)
+    'efg'
+
+    Data last:
+    >>> R.slice_string(1)('abcdefghijkl')
+    'bcdefghijkl'
+    >>> R.slice_string(4, 7)('abcdefghijkl')
+    'efg'
+
+    """
     if end is None:
-        return s[start:]
-    return s[start:end]
+        return string[start:]
+    return string[start:end]
 
 
 @slice_string.register  # pyright: ignore[reportFunctionMemberAccess]

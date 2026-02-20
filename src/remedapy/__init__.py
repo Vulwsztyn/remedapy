@@ -111,6 +111,7 @@ from .sample import sample
 from .set import set
 from .set_path import set_path
 from .shuffle import shuffle
+from .slice import slice
 from .slice_string import slice_string
 from .sort import sort
 from .sorted_index import sorted_index
@@ -266,6 +267,7 @@ __all__ = [
     'set',
     'set_path',
     'shuffle',
+    'slice',
     'slice_string',
     'sort',
     'sorted_index',
