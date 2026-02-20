@@ -82,7 +82,6 @@ NOT_DOCSTRINGED = {
     'sample',
     'set',
     'set_path',
-    'shuffle',
     'slice_string',
     'sort',
     'sorted_index',
