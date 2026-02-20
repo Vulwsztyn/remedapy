@@ -28,7 +28,10 @@ pyright:
 bump:
     uv version --bump patch
 
-fix: format (isort "--fix") (lint "--fix") pyright
+typos *flags:
+    typos {{flags}}
+
+fix: typos format (isort "--fix") (lint "--fix") pyright 
 
 check: format isort lint pyright
 

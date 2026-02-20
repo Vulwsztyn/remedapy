@@ -51,7 +51,7 @@ def clamp(*, max: T) -> Callable[[T], T]: ...
 
 def clamp(*args: int | float, **kwargs: int | float) -> int | float | Callable[[int | float], int | float]:  # pyright: ignore[reportInconsistentOverload]  # noqa: D417
     """
-    Returns a number if it is within the range specified by the arguments, othewise the closer boundary.
+    Returns a number if it is within the range specified by the arguments, otherwise the closer boundary.
 
     Works like min and max at the same time.
 
