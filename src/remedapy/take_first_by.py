@@ -20,7 +20,9 @@ def take_first_by(n: int, fn: Callable[[T], SupportsGtLt], /) -> Callable[[Itera
 @make_data_last
 def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], SupportsGtLt], /) -> list[T]:
     """
-    Yields the first n elements of the iterable, if sorted by the function provided.
+    Yields the first n elements of the iterable, as if it were sorted by the function provided.
+
+    They are yielded in the order they appear in the iterable.
 
     Parameters
     ----------
@@ -29,7 +31,7 @@ def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], Support
     n : int
         Number of elements to yield (positional-only).
     function: Callable[[T], SupportsGtLt]
-        Function to sort the iterable by (positional-only).
+        Function to "sort" the iterable by (positional-only).
 
     Returns
     -------
