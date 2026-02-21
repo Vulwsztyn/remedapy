@@ -20,7 +20,12 @@ def zip_with(fn: Callable[[T, U], V], /) -> Callable[[Iterable[T], Iterable[U]],
 
 @make_data_last2
 def zip_with(
-    first: Iterable[T], second: Iterable[U], function: Callable[[T, U], V], /, *, strict: bool = False,
+    first: Iterable[T],
+    second: Iterable[U],
+    function: Callable[[T, U], V],
+    /,
+    *,
+    strict: bool = False,
 ) -> Iterable[V]:
     """
     Yields the result of applying the function to pairs of elements from two iterables.
