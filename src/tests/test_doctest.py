@@ -49,7 +49,6 @@ NOT_DOCSTRINGED = {
     'omit',
     'omit_by',
     'once',
-    'only',
     'partial',
     'partition',
     'path_or',
