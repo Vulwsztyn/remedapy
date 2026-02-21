@@ -55,15 +55,22 @@ def split_at(
     ([1, 2, 3, 4], [5])
 
     """
-    if is_sequence(iterable):
-        data_list = iterable
+    if index < 0:
+        if is_sequence(iterable):
+            n_ = index % len(iterable)
+            data_list = iterable
+        else:
+            data_list = list(iterable)
+            n_ = index % len(data_list)
+        iterable_ = iter(data_list)
     else:
-        data_list = list(iterable)
-    n_ = index % len(data_list)
-    index = 0
+        iterable_ = iter(iterable)
+        n_ = index
     result: tuple[list[T], list[T]] = ([], [])
-    for i, v in enumerate(data_list):
+    for i, v in enumerate(iterable_):
         if i == n_:
-            index = 1
-        result[index].append(v)
+            result[1].append(v)
+            break
+        result[0].append(v)
+    result[1].extend(iterable_)
     return result
