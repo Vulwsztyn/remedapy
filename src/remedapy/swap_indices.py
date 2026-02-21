@@ -50,7 +50,42 @@ def swap_indices_iterable(it: Sequence[T], index1: int, index2: int, /) -> Itera
 
 
 @make_data_last
-def swap_indices(it: Sequence[T], index1: int, index2: int, /) -> Iterable[T]:
-    if isinstance(it, str):
-        return swap_indices_string(it, index1, index2)  # pyright: ignore[reportReturnType]
-    return swap_indices_iterable(it, index1, index2)
+def swap_indices(iterable: Sequence[T], index1: int, index2: int, /) -> Iterable[T] | str:
+    """
+    Yields elements of the given iterable swapping the 2 elements at the given indices.
+
+    Parameters
+    ----------
+    iterable : Iterable[T]
+        Iterable to yield elements from (positional-only).
+    index1 : int
+        Index of the first element to swap (positional-only).
+    index2 : int
+        Index of the second element to swap (positional-only).
+
+    Returns
+    -------
+    Iterable[T]
+        Iterable with the elements at the given indices swapped.
+
+    Examples
+    --------
+    Data first:
+    >>> list(R.swap_indices(['a', 'b', 'c'], 0, 1))
+    ['b', 'a', 'c']
+    >>> list(R.swap_indices(['a', 'b', 'c'], 1, -1))
+    ['a', 'c', 'b']
+    >>> R.swap_indices('abc', 0, 1)
+    'bac'
+
+    Data last:
+    >>> list(R.swap_indices(0, 1)(['a', 'b', 'c']))
+    ['b', 'a', 'c']
+    >>> R.swap_indices(0, -1)('abc')
+    'cba'
+
+    """
+    # TODO: support iterable instead of Sequence
+    if isinstance(iterable, str):
+        return swap_indices_string(iterable, index1, index2)
+    return swap_indices_iterable(iterable, index1, index2)
