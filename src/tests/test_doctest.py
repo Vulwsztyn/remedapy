@@ -77,7 +77,6 @@ NOT_DOCSTRINGED = {
     'sum_by',
     'swap_indices',
     'swap_props',
-    'tap',
     'times',
     'truncate',
     'values',
