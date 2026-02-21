@@ -100,8 +100,6 @@ NOT_DOCSTRINGED = {
     'unique_with',
     'values',
     'when',
-    'zip',
-    'zip_with',
 }
 
 
