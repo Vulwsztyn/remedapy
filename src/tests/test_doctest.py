@@ -58,8 +58,6 @@ NOT_DOCSTRINGED = {
     'piped',
     'prop',
     'pull_object',
-    'random_string',
-    'range',
     'rank_by',
     'reduce',
     'set',
