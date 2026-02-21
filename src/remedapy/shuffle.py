@@ -18,9 +18,7 @@ def shuffle() -> Callable[[Iterable[T]], list[T]]: ...
 @make_data_last
 def shuffle(iterable: Iterable[T], /) -> list[T]:
     """
-    Yields the elements of the iterable in random order.
-
-    Accumulates the elements of the iterable in a list before yielding them.
+    Returns the elements of the iterable in random order.
 
     Parameters
     ----------

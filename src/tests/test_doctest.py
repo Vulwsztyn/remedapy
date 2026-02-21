@@ -62,7 +62,6 @@ NOT_DOCSTRINGED = {
     'range',
     'rank_by',
     'reduce',
-    'sample',
     'set',
     'set_path',
     'sorted_index',
