@@ -7,8 +7,6 @@ import remedapy as R
 
 NOT_DOCSTRINGED = {
     'conditional',
-    'drop_last',
-    'drop_last_while',
     'entries',
     'evolve',
     'filter',
@@ -84,8 +82,6 @@ NOT_DOCSTRINGED = {
     'sum_by',
     'swap_indices',
     'swap_props',
-    'take_last',
-    'take_last_while',
     'tap',
     'times',
     'truncate',
