@@ -26,7 +26,7 @@ def is_bool(value: Any, /) -> TypeGuard[bool]:
 
     Returns
     -------
-    result: bool
+    result: TypeGuard[bool]
         Whether the value passed is boolean.
 
     Examples
