@@ -43,7 +43,6 @@ NOT_DOCSTRINGED = {
     'is_sized',
     'is_subset',
     'is_superset',
-    'is_truthy',
     'keys',
     'last',
     'map',
