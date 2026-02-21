@@ -68,7 +68,6 @@ NOT_DOCSTRINGED = {
     'sorted_last_index',
     'sorted_last_index_by',
     'splice',
-    'split',
     'split_at',
     'split_when',
     'sum_by',
