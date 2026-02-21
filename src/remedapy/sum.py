@@ -18,7 +18,7 @@ def sum() -> Callable[[Iterable[TNum]], TNum]: ...
 
 
 @make_data_last
-def sum(data: Iterable[TNum], /) -> TNum:
+def sum(iterable: Iterable[TNum], /) -> TNum:
     """
     Sums the iterable of numbers.
 
@@ -26,7 +26,7 @@ def sum(data: Iterable[TNum], /) -> TNum:
 
     Parameters
     ----------
-    data : iterable
+    iterable : iterable
         Iterable to sum (positional-only).
 
     Returns
@@ -47,4 +47,4 @@ def sum(data: Iterable[TNum], /) -> TNum:
     6
 
     """
-    return real_sum(data)  # pyright: ignore[reportReturnType]
+    return real_sum(iterable)  # pyright: ignore[reportReturnType]
