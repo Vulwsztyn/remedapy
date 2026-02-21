@@ -95,8 +95,6 @@ NOT_DOCSTRINGED = {
     'tap',
     'times',
     'truncate',
-    'unique_by',
-    'unique_with',
     'values',
     'when',
 }
