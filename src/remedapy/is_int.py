@@ -19,6 +19,8 @@ def is_int(value: Any, /) -> TypeGuard[int]:
     """
     A function that checks if the passed parameter is an integer and narrows its type accordingly.
 
+    Alias to `isinstance(value, int)`.
+
     Parameters
     ----------
     value: Any
