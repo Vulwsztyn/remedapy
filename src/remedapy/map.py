@@ -37,6 +37,7 @@ def map(
     callbackfn: Callable[[], R] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     /,
 ) -> Iterable[R]:
+    # TODO: create a decorator to handle caching this case
     sig = inspect.signature(callbackfn)
     num_params = len(sig.parameters)
     match num_params:
