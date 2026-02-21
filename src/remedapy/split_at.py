@@ -33,7 +33,7 @@ def split_at(
 
     Returns
     -------
-    tuple[Sequence[T], Sequence[T]]
+    tuple[list[T], list[T]]
         Tuple of two sequences.
 
     Examples
