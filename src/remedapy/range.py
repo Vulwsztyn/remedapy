@@ -57,10 +57,11 @@ def range(start: int | float, end: int | float, /, *, step: int | float = 1) -> 
     [1, 2, 3, 4]
     >>> R.pipe(1, R.range(5), list)
     [1, 2, 3, 4]
-    >>> list(R.range(1.5, 7.8, step=1.2))
-    [1.5, 2.7, 3.9..., 5.1..., 6.3..., 7.5...]
+    >>> R.pipe(1.5, R.range(7.8, step=1.2), R.map(R.round(1)), list)
+    [1.5, 2.7, 3.9, 5.1, 6.3, 7.5]
 
     """
+    # TODO: support giving start and end later
     current = start
     while current < end:
         yield current
