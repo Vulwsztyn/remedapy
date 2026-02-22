@@ -31,7 +31,7 @@ def entries(
     Returns
     -------
     Iterable[tuple[K, V]]
-        Key-value pairs from the dict.
+        Key-value pairs from the dict (positional-only).
 
     Examples
     --------

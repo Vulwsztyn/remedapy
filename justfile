@@ -1,3 +1,5 @@
+fixtest: fix test
+
 test2:
     uv run pytest
 
