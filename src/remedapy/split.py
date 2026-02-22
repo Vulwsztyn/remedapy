@@ -36,7 +36,7 @@ def split(  # pyright: ignore[reportInconsistentOverload]
     separator: Separator | re.Pattern[str]
         Separator to split by (positional-only).
     limit: int | None
-        Maximum number of splits (keyword-only).
+        Maximum number of splits (keyword-only, optional).
 
     Returns
     -------

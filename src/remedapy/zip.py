@@ -31,7 +31,7 @@ def zip(first: Iterable[T], second: Iterable[U], /, *, strict: bool = False) -> 
     second: Iterable[U]
         Second iterable (positional-only).
     strict: bool
-        Whether to raise StopIteration if the iterables are of different lengths (keyword-only).
+        Whether to raise StopIteration if the iterables are of different lengths (keyword-only, optional).
 
     Returns
     -------

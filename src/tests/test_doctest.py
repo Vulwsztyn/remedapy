@@ -61,7 +61,6 @@ NOT_DOCSTRINGED = {
     'sorted_last_index_by',
     'splice',
     'swap_props',
-    'truncate',
 }
 
 

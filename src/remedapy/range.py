@@ -37,7 +37,7 @@ def range(start: int | float, end: int | float, /, *, step: int | float = 1) -> 
     end: int | float
         End of the range (positional-only).
     step: int | float
-        Step of the range(keyword-only).
+        Step of the range(keyword-only, optional).
 
     Returns
     -------

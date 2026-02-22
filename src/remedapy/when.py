@@ -75,7 +75,7 @@ def when(
     transformer: Callable[[T], ReturnType] | Callable[[], ReturnType]
         The transformer to apply to data if the predicate is true (positional-only).
     on_false: Callable[[T], ReturnType] | Callable[[], ReturnType] | None
-        The transformer to apply to data if the predicate is false (keyword-only).
+        The transformer to apply to data if the predicate is false (keyword-only, optional).
 
     Returns
     -------

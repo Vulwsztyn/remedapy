@@ -39,7 +39,7 @@ def zip_with(
     function: Callable[[T, U], V]
         Function to apply to pairs of elements (positional-only).
     strict: bool
-        Whether to raise StopIteration if the iterables are of different lengths (keyword-only).
+        Whether to raise StopIteration if the iterables are of different lengths (keyword-only, optional).
 
     Returns
     -------

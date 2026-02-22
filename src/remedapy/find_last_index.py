@@ -29,7 +29,7 @@ def find_last_index(iterable: Iterable[T], predicate: Callable[[T], bool], /, de
     predicate: Callable[[T], bool]
         Predicate to check the elements of the iterable (positional-only).
     default: U
-        Default value to return if no element satisfies the predicate - default default value is -1 (keyword-only).
+        Default value to return if no element satisfies the predicate (keyword-only, optional).
 
     Returns
     -------
