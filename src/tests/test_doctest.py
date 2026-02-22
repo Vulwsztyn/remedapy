@@ -19,7 +19,6 @@ NOT_DOCSTRINGED = {
     'group_by_prop',
     'identity',
     'index_by',
-    'intersection_with',
     'is_empty',
     'is_list',
     'is_proper_subset',
