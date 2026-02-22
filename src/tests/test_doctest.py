@@ -14,7 +14,6 @@ NOT_DOCSTRINGED = {
     'for_each',
     'for_each_dict',
     'from_keys',
-    'get',
     'group_by',
     'group_by_prop',
     'index_by',
