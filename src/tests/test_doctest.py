@@ -43,7 +43,6 @@ NOT_DOCSTRINGED = {
     'path_or',
     'pipe',
     'piped',
-    'pull_object',
     'rank_by',
     'reduce',
     'set',
