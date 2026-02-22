@@ -68,9 +68,9 @@ select = [
     # pyflakes
     "F",
     # equivalent of flake-commas
-    "COM812",
+    # "COM812", # ruff told me to disable it
     # equivalent of flake8-quotes
-    "Q003",
+    # "Q003", # ruff told me to disable it
     # equivalent of flake8-docstrings
     "D",
     # equivalent of flake8-bugbear

@@ -34,6 +34,10 @@ def swap_props(data: dict[Key, T], prop1: Key, prop2: Key, /) -> dict[Key, T]:
     dict[Key, T]
         Dict with the values of the given properties swapped.
 
+    See Also
+    --------
+    swap_indices
+
     Examples
     --------
     Data first:
