@@ -45,7 +45,6 @@ NOT_DOCSTRINGED = {
     'piped',
     'rank_by',
     'reduce',
-    'set_path',
     'sorted_index',
     'sorted_index_by',
     'sorted_index_with',
