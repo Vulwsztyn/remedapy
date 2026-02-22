@@ -40,7 +40,6 @@ NOT_DOCSTRINGED = {
     'once',
     'partial',
     'partition',
-    'path_or',
     'pipe',
     'piped',
     'rank_by',
