@@ -41,7 +41,6 @@ NOT_DOCSTRINGED = {
     'partial',
     'partition',
     'path_or',
-    'pick_by',
     'pipe',
     'piped',
     'prop',
