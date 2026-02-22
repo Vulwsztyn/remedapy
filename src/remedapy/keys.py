@@ -21,6 +21,7 @@ def keys(
     source: dict[str | int, Any] | Iterable[Any],
     /,
 ) -> Iterable[str]:
+    # TODO: int
     if isinstance(source, dict):
         return (str(k) for k in source.keys())
     return (str(x) for x in range(length(source)))
