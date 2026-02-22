@@ -44,6 +44,10 @@ def slice_string(string: str, start: int, end: int | None = None, /) -> str:
     str
         String from the start index to the end index.
 
+    See Also
+    --------
+    slice
+
     Examples
     --------
     Data first:

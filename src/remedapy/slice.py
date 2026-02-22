@@ -46,6 +46,11 @@ def slice(iterable: Iterable[T], start: int, end: int | None = None, /) -> Itera
     Iterable[T]
         Iterable from the start index to the end index.
 
+    See Also
+    --------
+    slice_string
+    splice
+
     Examples
     --------
     Data first:

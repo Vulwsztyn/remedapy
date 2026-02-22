@@ -59,7 +59,6 @@ NOT_DOCSTRINGED = {
     'sorted_index_with',
     'sorted_last_index',
     'sorted_last_index_by',
-    'splice',
 }
 
 
