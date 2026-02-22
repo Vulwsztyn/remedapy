@@ -28,7 +28,6 @@ NOT_DOCSTRINGED = {
     'is_superset',
     'keys',
     'map',
-    'map_keys',
     'map_to_obj',
     'map_values',
     'map_with_feedback',
