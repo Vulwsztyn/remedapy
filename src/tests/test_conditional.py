@@ -5,12 +5,12 @@ class TestConditional:
     def test_data_first(self):
         # R.conditional(data, ...cases);
         nameOrId: str | int | bool = 3
-        r = R.conditional(
+        r: str = R.conditional(
             nameOrId,
             [(R.is_string, lambda name: f'Hello {name}'), (R.is_number, lambda id: f'Hello ID: {id}')],
         )
         assert r == 'Hello ID: 3'
-        r2 = R.conditional(
+        r2: str | None = R.conditional(
             nameOrId,
             [
                 (R.is_string, lambda name: f'Hello {name}'),
@@ -19,7 +19,7 @@ class TestConditional:
             ],
         )
         assert r2 == 'Hello ID: 3'
-        r3 = R.conditional(
+        r3: str | None = R.conditional(
             nameOrId,
             [
                 (R.is_string, lambda name: f'Hello {name}'),
@@ -28,7 +28,7 @@ class TestConditional:
             ],
         )
         assert r3 == 'Hello ID: 3'
-        r4 = R.conditional(
+        r4: str = R.conditional(
             nameOrId,
             [
                 (R.is_string, lambda name: f'Hello {name}'),
@@ -37,7 +37,7 @@ class TestConditional:
             ],
         )
         assert r4 == 'Hello ID: 3'
-        r5 = R.conditional(
+        r5: str = R.conditional(
             None,
             [
                 (R.is_string, lambda name: f'Hello {name}'),
@@ -49,28 +49,20 @@ class TestConditional:
 
     def test_data_last(self):
         # R.conditional(...cases)(data);
-        # nameOrId: str | int | bool = 3
-        # assert R.pipe(
-        #  nameOrId,
-        #  R.conditional(
-        #  [R.isString, (name) => `Hello ${name}`],
-        #  [R.isNumber, (id) => `Hello ID: ${id}`],
-        #  ),
-        #  ) == 'Hello ID: 3'
-        # assert R.pipe(
-        #  nameOrId,
-        #  R.conditional(
-        #  [R.isString, (name) => `Hello ${name}`],
-        #  [R.isNumber, (id) => `Hello ID: ${id}`],
-        #  R.constant(undefined),
-        #  ),
-        #  ) == 'Hello ID: 3'
-        # assert R.pipe(
-        #  nameOrId,
-        #  R.conditional(
-        #  [R.isString, (name) => `Hello ${name}`],
-        #  [R.isNumber, (id) => `Hello ID: ${id}`],
-        #  (something) => `Hello something (${JSON.stringify(something)})`,
-        #  ),
-        #  ) == 'Hello ID: 3'
-        pass
+        cond = R.conditional(
+            [
+                (R.is_string, lambda name: f'Hello {name}'),
+                (R.is_number, lambda id: f'Hello ID: {id}'),
+            ],
+        )
+        x: str = cond(3)
+        assert x == 'Hello ID: 3'
+        cond2 = R.conditional(
+            [
+                (R.is_string, lambda name: f'Hello {name}'),
+                (R.is_number, lambda id: f'Hello ID: {id}'),
+                R.constant(None),
+            ],
+        )
+        x2: str | None = cond2('3')
+        assert x2 == 'Hello 3'
