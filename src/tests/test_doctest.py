@@ -63,7 +63,6 @@ NOT_DOCSTRINGED = {
     'swap_props',
     'truncate',
     'values',
-    'when',
 }
 
 
