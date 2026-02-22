@@ -62,7 +62,6 @@ NOT_DOCSTRINGED = {
     'splice',
     'swap_props',
     'truncate',
-    'values',
 }
 
 
