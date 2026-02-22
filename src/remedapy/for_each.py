@@ -26,6 +26,7 @@ def for_each(fn: Callable[[T], Any], /) -> Callable[[Iterable[T]], list[T]]: ...
 # TODO: index and whole array?
 @make_data_last
 def for_each(iterable: Iterable[T], fn: Callable[[], None] | Callable[[T], None], /) -> list[T]:
+
     sig = inspect.signature(fn)
     num_params = len(sig.parameters)
     result: list[T] = []
