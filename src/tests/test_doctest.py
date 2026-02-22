@@ -6,8 +6,6 @@ import pytest
 import remedapy as R
 
 NOT_DOCSTRINGED = {
-    'entries',
-    'evolve',
     'filter',
     'first_by',
     'flat',

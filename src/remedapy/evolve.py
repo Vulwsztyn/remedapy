@@ -19,6 +19,41 @@ def evolve(evolver: Evolver[Key], /) -> Callable[[dict[Key, Any]], dict[Key, Any
 
 @make_data_last
 def evolve(data: dict[Key, Any], evolver: Evolver[Key], /) -> dict[Key, Any]:
+    """
+    Creates a new dict by applying functions from evolver to the values from the given dict.
+
+    Parameters
+    ----------
+    data: dict[K, V]
+        The dict to apply the evolver to.
+    evolver: Evolver[K]
+        The evolver to apply to the values from the given dict.
+
+    Returns
+    -------
+    dict[K, V]
+        The new dict with the same keys as the given dict and the values transformed by the evolver.
+
+    Examples
+    --------
+    Data first:
+    >>> evolver = {
+    ...     'count': R.add(1),
+    ...     'time': {'elapsed': R.add(1), 'remaining': R.add(-1)},
+    ... }
+    >>> data = {
+    ...     'id': 10,
+    ...     'count': 10,
+    ...     'time': {'elapsed': 100, 'remaining': 1400},
+    ... }
+    >>> R.evolve(data, evolver)
+    {'id': 10, 'count': 11, 'time': {'elapsed': 101, 'remaining': 1399}}
+
+    Data last:
+    >>> R.evolve(evolver)(data)
+    {'id': 10, 'count': 11, 'time': {'elapsed': 101, 'remaining': 1399}}
+
+    """
     result: dict[Key, Any] = {}
     for k, v in data.items():
         if k in evolver:
