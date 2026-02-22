@@ -15,5 +15,5 @@ class TestIsString:
 
     def test_data_last(self):
         # R.is_string()(data);
-        assert R.is_empty([])
-        assert not R.is_empty(0)
+        assert R.is_empty()([])
+        assert not R.is_empty()(0)
