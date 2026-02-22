@@ -28,9 +28,9 @@ def values(
     source: dict[Any, T] | Iterable[T]
         Iterable or dict (positional-only).
 
-    Returns
-    -------
-    Iterable[T]
+    Yields
+    ------
+    T
         The values.
 
     Examples
