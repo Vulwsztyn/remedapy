@@ -19,6 +19,36 @@ def nth_by(index: int, fn: Callable[[T], 'SupportsGtLt'], /) -> Callable[[Iterab
 
 @make_data_last
 def nth_by(iterable: Iterable[T], index: int, function: Callable[[T], 'SupportsGtLt'], /) -> T:
+    """
+    Returns the elements that would be n-th if the iterable were sorted by the function.
+
+    They are yielded in the order they appear in the iterable.
+
+    Parameters
+    ----------
+    iterable : Iterable[T]
+        Input iterable (positional-only).
+    index : int
+        Index of the element to return (positional-only).
+    function: Callable[[T], SupportsGtLt]
+        Function to "sort" the iterable by (positional-only).
+
+    Returns
+    -------
+    T
+        The n-th element of the iterable if sorted by the function provided.
+
+    Examples
+    --------
+    Data first:
+    >>> R.nth_by([2, 1, 4, 5, 3], 2, R.identity())
+    3
+
+    Data last:
+    >>> R.pipe([2, 1, 4, 5, 3], R.nth_by(2, R.identity()))
+    3
+
+    """
     iterable_ = iter(iterable)
     original_heap: list[T] = []
     for _ in range(index + 1):

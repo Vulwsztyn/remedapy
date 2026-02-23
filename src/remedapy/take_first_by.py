@@ -33,9 +33,9 @@ def take_first_by(iterable: Iterable[T], n: int, function: Callable[[T], Support
     function: Callable[[T], SupportsGtLt]
         Function to "sort" the iterable by (positional-only).
 
-    Returns
-    -------
-    Iterable[T]
+    Yields
+    ------
+    T
         First n elements of the iterable if sorted by the function provided.
 
     Examples
