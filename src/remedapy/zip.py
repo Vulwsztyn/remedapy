@@ -33,9 +33,9 @@ def zip(first: Iterable[T], second: Iterable[U], /, *, strict: bool = False) -> 
     strict: bool
         Whether to raise StopIteration if the iterables are of different lengths (keyword-only, optional).
 
-    Returns
-    -------
-    Iterable[tuple[T, U]]
+    Yields
+    ------
+    tuple[T, U]
         Pairs of elements from the two iterables.
 
     Examples
