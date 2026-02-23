@@ -59,6 +59,10 @@ def partition(
     tuple[list[T], list[T]]
         A tuple of two lists: the first with items that satisfy the predicate and the second with items that don't.
 
+    See Also
+    --------
+    filter
+
     Examples
     --------
     Data first:

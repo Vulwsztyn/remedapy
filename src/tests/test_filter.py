@@ -14,10 +14,7 @@ class TestFilter:
 
     def test_data_last(self):
         # R.filter(callbackfn)(data);
-        def is_odd(x: int) -> bool:
-            return x % 2 == 1
-
-        assert R.pipe([1, 2, 3], R.filter(is_odd), list) == [1, 3]
+        assert R.pipe([1, 2, 3], R.filter(R.is_odd), list) == [1, 3]
 
     def test_more_params(self):
         assert list(R.filter([1, 2, 3], lambda _, i: i % 2 == 1)) == [2]
