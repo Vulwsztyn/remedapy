@@ -33,7 +33,6 @@ NOT_DOCSTRINGED = {
     'merge',
     'merge_all',
     'merge_deep',
-    'negate',
     'partial',
     'partition',
     'pipe',
