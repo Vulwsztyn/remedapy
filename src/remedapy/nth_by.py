@@ -38,6 +38,11 @@ def nth_by(iterable: Iterable[T], index: int, function: Callable[[T], 'SupportsG
     T
         The n-th element of the iterable if sorted by the function provided.
 
+    See Also
+    --------
+    first_by
+    take_first_by
+
     Examples
     --------
     Data first:
