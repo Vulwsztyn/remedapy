@@ -40,6 +40,11 @@ def pick_by(data: dict[Key, T], predicate: Predicate[T, Key], /) -> dict[Key, T]
     dict[K, V]
         The new dict with the picked keys.
 
+    See Also
+    --------
+    omit_by
+    pick
+
     Examples
     --------
     Data first:

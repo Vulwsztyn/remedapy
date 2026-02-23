@@ -34,7 +34,6 @@ NOT_DOCSTRINGED = {
     'merge_all',
     'merge_deep',
     'negate',
-    'omit_by',
     'once',
     'partial',
     'partition',

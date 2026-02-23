@@ -32,6 +32,11 @@ def pick(data: dict[Key, T], keys: Collection[Key], /) -> dict[Key, T]:
     dict[K, V]
         The new dict with the picked keys.
 
+    See Also
+    --------
+    omit
+    pick_by
+
     Examples
     --------
     Data first:

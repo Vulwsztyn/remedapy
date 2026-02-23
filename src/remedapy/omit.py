@@ -32,6 +32,11 @@ def omit(data: dict[Key, T], keys: Collection[Key], /) -> dict[Key, T]:
     dict[K, V]
         The new dict with the omitted keys.
 
+    See Also
+    --------
+    omit_by
+    pick
+
     Examples
     --------
     Data first:
