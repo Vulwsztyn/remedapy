@@ -1,4 +1,4 @@
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Collection
 from typing import TypeVar, overload
 
 from remedapy.decorator import make_data_last
@@ -8,15 +8,15 @@ T = TypeVar('T')
 
 
 @overload
-def pick(data: dict[Key, T], keys: Iterable[Key], /) -> dict[Key, T]: ...
+def pick(data: dict[Key, T], keys: Collection[Key], /) -> dict[Key, T]: ...
 
 
 @overload
-def pick(keys: Iterable[Key], /) -> Callable[[dict[Key, T]], dict[Key, T]]: ...
+def pick(keys: Collection[Key], /) -> Callable[[dict[Key, T]], dict[Key, T]]: ...
 
 
 @make_data_last
-def pick(data: dict[Key, T], keys: Iterable[Key], /) -> dict[Key, T]:
+def pick(data: dict[Key, T], keys: Collection[Key], /) -> dict[Key, T]:
     """
     Creates a new dict by picking the given keys from the given dict.
 
@@ -24,7 +24,7 @@ def pick(data: dict[Key, T], keys: Iterable[Key], /) -> dict[Key, T]:
     ----------
     data: dict[K, V]
         The dict to pick keys from.
-    keys: Iterable[K]
+    keys: Collection[K]
         The keys to pick from the dict.
 
     Returns
