@@ -1,7 +1,7 @@
-fixtest: fix test
-
 test2:
     uv run pytest
+
+fixtest: fix test
 
 test:
     uv run pytest --cov src/remedapy --cov-report=term-missing --cov-fail-under=100
