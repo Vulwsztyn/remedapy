@@ -11,7 +11,6 @@ NOT_DOCSTRINGED = {
     'fold',
     'for_each',
     'for_each_dict',
-    'group_by',
     'group_by_prop',
     'index_by',
     'is_list',
