@@ -12,7 +12,6 @@ NOT_DOCSTRINGED = {
     'for_each',
     'for_each_dict',
     'index_by',
-    'is_list',
     'is_proper_subset',
     'is_proper_superset',
     'is_sequence',
