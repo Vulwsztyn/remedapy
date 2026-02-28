@@ -34,7 +34,7 @@ def map(
 @make_data_last
 def map(
     iterable: Iterable[T],
-    callbackfn: Callable[[], R] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
+    function: Callable[[], R] | Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R],
     /,
 ) -> Iterable[R]:
     """
@@ -44,7 +44,7 @@ def map(
     ----------
     iterable: Iterable[T]
         The iterable to map.
-    callbackfn: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R]
+    function: Callable[[T], R] | Callable[[T, int], R] | Callable[[T, int, Sequence[T]], R]
         The function to apply to each element.
 
     Yields
@@ -74,21 +74,21 @@ def map(
 
     """
     # TODO: create a decorator to handle caching this case
-    sig = inspect.signature(callbackfn)
+    sig = inspect.signature(function)
     num_params = len(sig.parameters)
     match num_params:
         case 0:
-            callbackfn = cast(Callable[[], R], callbackfn)
-            return (callbackfn() for _ in iterable)
+            function = cast(Callable[[], R], function)
+            return (function() for _ in iterable)
         case 1:
-            callbackfn = cast(Callable[[T], R], callbackfn)
-            return (callbackfn(item) for item in iterable)
+            function = cast(Callable[[T], R], function)
+            return (function(item) for item in iterable)
         case 2:
-            callbackfn = cast(Callable[[T, int], R], callbackfn)
-            return (callbackfn(item, index) for index, item in enumerate(iterable))
+            function = cast(Callable[[T, int], R], function)
+            return (function(item, index) for index, item in enumerate(iterable))
         case 3:
-            callbackfn = cast(Callable[[T, int, Iterable[T]], R], callbackfn)
+            function = cast(Callable[[T, int, Iterable[T]], R], function)
             data_list = list(iterable)
-            return (callbackfn(item, index, data_list) for index, item in enumerate(data_list))
+            return (function(item, index, data_list) for index, item in enumerate(data_list))
         case _:  # pragma: no cover
             raise ValueError(f'Unsupported number of parameters: {num_params}')
