@@ -42,3 +42,7 @@ how_many_more:
 
 how_many_more_old:
     grep -n "^\s*- \[ \]" README.md | wc -l
+
+generate_readme:
+    uv run python readme_generation/generate.py
+    markdownlint-cli2 "**/*.md" --fix

@@ -36,6 +36,7 @@ def make_data_last2(
         1 for x in inspect.signature(f).parameters.values() if x.kind == inspect.Parameter.POSITIONAL_ONLY
     )
 
+    @wraps(f)
     def inner(*args: Any, **kwargs: Any) -> R | Callable[[DataT], R] | Callable[[DataT, DataT2], R]:
         if len(args) == number_of_positional_params:
             return f(*args, **kwargs)

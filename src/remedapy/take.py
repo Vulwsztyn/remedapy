@@ -46,7 +46,9 @@ def take(iterable: Iterable[T], n: int, /) -> Iterable[T]:
     [0, 1]
 
     """
+    if n <= 0:
+        return
     for i, x in enumerate(iterable):
-        if i >= n:
-            break
         yield x
+        if i + 1 == n:
+            break

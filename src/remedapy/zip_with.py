@@ -41,10 +41,10 @@ def zip_with(
     strict: bool
         Whether to raise StopIteration if the iterables are of different lengths (keyword-only, optional).
 
-    Returns
-    -------
-    Iterable[V]
-        Results of applying the function to pairs of elements from two iterables.
+    Yields
+    ------
+    V
+        Result of applying the function to pairs of elements from two iterables.
 
     Examples
     --------
