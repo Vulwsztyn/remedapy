@@ -5,17 +5,6 @@ import pytest
 
 import remedapy as R
 
-NOT_DOCSTRINGED = {
-    'pipe',
-    'piped',
-    'rank_by',
-    'sorted_index',
-    'sorted_index_by',
-    'sorted_index_with',
-    'sorted_last_index',
-    'sorted_last_index_by',
-}
-
 
 class TestDoctests:
     @pytest.mark.parametrize(
@@ -24,8 +13,6 @@ class TestDoctests:
     )
     def test_doctests(self, fn: str):
         """Test all doctests using pytest."""
-        if fn in NOT_DOCSTRINGED:
-            return
         path = str(Path(__file__).parent.parent / 'remedapy' / f'{fn}.py')
         results = doctest.testfile(path, module_relative=False, extraglobs={'R': R}, optionflags=doctest.ELLIPSIS)
         assert results.attempted > 0

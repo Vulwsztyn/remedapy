@@ -219,5 +219,29 @@ def piped(
 ) -> Callable[[A], P]: ...
 
 
-def piped(*args: Any) -> Any:
-    return lambda x: pipe(x, *args)  # pyright: ignore[reportUnknownVariableType, reportUnknownArgumentType, reportUnknownLambdaType]
+def piped(*functions: Any) -> Any:
+    """
+    Data last version of `pipe`.
+
+    Parameters
+    ----------
+    *functions : Callable
+        The functions to compose (positional-only).
+
+    Returns
+    -------
+    Callable
+        The function composed of the given functions.
+
+    See Also
+    --------
+    pipe
+
+    Examples
+    --------
+    Data last:
+    >>> list(R.map([{'a': 1}, {'a': 2}, {'a': 3}], R.piped(R.prop('a'), R.default_to(0), R.add(1))))
+    [2, 3, 4]
+
+    """
+    return lambda x: pipe(x, *functions)  # pyright: ignore[reportUnknownVariableType, reportUnknownArgumentType, reportUnknownLambdaType]

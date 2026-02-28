@@ -19,4 +19,42 @@ def sorted_index(item: 'SupportsRichComparisonT', /) -> Callable[[Sequence['Supp
 
 @make_data_last
 def sorted_index(data: Sequence['SupportsRichComparisonT'], item: 'SupportsRichComparisonT', /) -> int:
+    """
+    Given a sorted sequence and an item, returns the index.
+
+    The index is the first position where the item should be inserted to keep the sequence sorted.
+
+    "sorted" means that elements are sorted.
+
+    The result is also the number of elements smaller that the item.
+
+    Parameters
+    ----------
+    data: Sequence[T]
+        The data.
+    item: T
+        The item to insert.
+
+    Returns
+    -------
+    int
+        The index. Will be non-negative.
+
+    See Also
+    --------
+    sorted_last_index
+
+    Examples
+    --------
+    Data first:
+    >>> R.sorted_index(['a', 'a', 'b', 'c', 'c'], 'c')
+    3
+    >>> R.sorted_index(['a', 'a', 'b', 'c', 'c'], 'd')
+    5
+
+    Data last:
+    >>> R.pipe(['a', 'a', 'b', 'c', 'c'], R.sorted_index('c'))
+    3
+
+    """
     return R.sorted_index_with(data, R.lt(item))

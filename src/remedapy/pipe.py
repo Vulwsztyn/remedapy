@@ -229,8 +229,35 @@ def pipe(
 ) -> P: ...
 
 
-def pipe(*args: Any) -> Any:
-    x = args[0]
-    for fn in args[1:]:
-        x = fn(x)
-    return x
+def pipe(data: Any, *functions: Any) -> Any:
+    """
+    Performs left-to-right function composition, passing data through functions in sequence.
+
+    Each function receives the output of the previous function.
+
+    Parameters
+    ----------
+    data: Any
+        The data to pass to the first function (positional-only).
+    *functions : Callable
+        The functions to compose (positional-only).
+
+    Returns
+    -------
+    Any
+        The result of the composed functions.
+
+    See Also
+    --------
+    piped
+
+    Examples
+    --------
+    Data first:
+    >>> R.pipe({'a': 'x', 'b': 'y', 'c': 'z'}, R.values(), list)
+    ['x', 'y', 'z']
+
+    """
+    for fn in functions:
+        data = fn(data)
+    return data
