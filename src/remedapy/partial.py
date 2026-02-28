@@ -224,8 +224,37 @@ def partial(
 ) -> Callable[P, R]: ...
 
 
-def partial(fn: Callable[..., T], *args: Any) -> Callable[..., T]:
+def partial(function: Callable[..., T], *args: Any) -> Callable[..., T]:
+    """
+    Returns a closure with args pre-set.
+
+    Parameters
+    ----------
+    function : Callable[..., T]
+        The function to partialize (positional-only).
+    *args : Any
+        The arguments to pre-set (positional-only).
+
+    Returns
+    -------
+    Callable[..., T]
+        The resulting closure.
+
+    Examples
+    --------
+    Data first:
+    >>> def sum3(a: int, b: int, c: int) -> int:
+    ...     return a + b + c
+    >>> p = R.partial(sum3, 1, 2)
+    >>> p(3)
+    6
+    >>> p2 = R.partial(sum3, 1)
+    >>> p2(2, 3)
+    6
+
+    """
+
     def returned(*args2: Any, **kwargs: Any) -> T:
-        return fn(*args, *args2, **kwargs)
+        return function(*args, *args2, **kwargs)
 
     return returned
