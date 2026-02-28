@@ -16,6 +16,12 @@ class TestForEachObj:
         assert R.for_each_dict(x, spy.call_int_str_dict_arg) == x
         assert spy.calls == [(), (1,), (1, 'a'), (1, 'a', x)]
 
+    def test_data_first_no_spy(self):
+        x: list[str] = []
+        result = R.for_each_dict({'a': 1, 'b': 2, 'c': 3}, lambda v, k: x.append(k + str(v)))
+        assert x == ['a1', 'b2', 'c3']
+        assert result == {'a': 1, 'b': 2, 'c': 3}
+
     def test_data_last(self):
         # R.for_each_obj(fn)(object)
         x = {'a': 1}

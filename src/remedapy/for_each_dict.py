@@ -34,6 +34,43 @@ def for_each_dict(
     fn: Callable[[T, Key, dict[Key, T]], Any] | Callable[[T, Key], Any] | Callable[[T], Any] | Callable[[], Any],
     /,
 ) -> dict[Key, T]:
+    """
+    Applies the given function to each key-value pair of the dict and then yields the element.
+
+    Parameters
+    ----------
+    data: dict[Key, T]
+        The dict to iterate over (positional-only).
+    fn: Callable[[], Any] |
+       Callable[[T], Any] |
+       Callable[[T, Key], Any] |
+       Callable[[T, Key, dict[Key, T]], Any]
+        The function to apply to each key-value pair of the dict (positional-only).
+
+    Returns
+    -------
+    dict[Key, T]
+        The given dict.
+
+    Examples
+    --------
+    Data first:
+    >>> x = []
+    >>> result = R.for_each_dict({'a': 1, 'b': 2, 'c': 3}, lambda v, k: x.append(k + str(v)))
+    >>> x
+    ['a1', 'b2', 'c3']
+    >>> result
+    {'a': 1, 'b': 2, 'c': 3}
+
+    Data last:
+    >>> x = []
+    >>> result = R.for_each_dict(lambda v, k: x.append(k + str(v)))({'a': 1, 'b': 2, 'c': 3})
+    >>> x
+    ['a1', 'b2', 'c3']
+    >>> result
+    {'a': 1, 'b': 2, 'c': 3}
+
+    """
     sig = inspect.signature(fn)
     num_params = len(sig.parameters)
     match num_params:
