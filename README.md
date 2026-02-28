@@ -7,7 +7,7 @@ A port of [Remeda.js](https://github.com/remeda/remeda).
 ## Features
 
 - As typed as possible with current python typing system.
-- Supports data-first (R.filter(array, fn)) and data-last (R.filter(fn)(array)) approaches.
+- Supports data-first (`R.filter(array, fn)`) and data-last (`R.filter(fn)(array)`) approaches.
 - Lazy evaluation support with functions returning iterables.
 - Fully documented with [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html), supports in-editor function documentation.
 - 100% code coverage.

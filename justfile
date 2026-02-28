@@ -9,10 +9,13 @@ test:
 build:
     rm -fr dist && uv build
 
-publish: check build 
+tag:
+    git tag $(uv version | tail -n 1 | cut -d " " -f2) 
+
+publish: check build tag
     uv publish --index testpypi
 
-publish-pypi: check build
+publish-pypi: check build tag
     uv publish
 
 format:
@@ -24,6 +27,9 @@ isort *flags:
 lint *flags:
     ruff check src --preview {{flags}}
 
+markdownlint *flags:
+    markdownlint-cli2 "**/*.md" {{flags}}
+
 pyright:
     basedpyright src
 
@@ -33,16 +39,11 @@ bump:
 typos *flags:
     typos {{flags}}
 
-fix: typos format (isort "--fix") (lint "--fix") pyright 
+fix: typos (markdownlint "--fix") format (isort "--fix") (lint "--fix") pyright 
 
-check: format isort lint pyright
-
-how_many_more:
-    uv run python -c "exec(open('./src/tests/test_doctest.py').read()); print(len(NOT_DOCSTRINGED))"
-
-how_many_more_old:
-    grep -n "^\s*- \[ \]" README.md | wc -l
+check: typos markdownlint format isort lint pyright 
 
 generate_readme:
     uv run python readme_generation/generate.py
-    markdownlint-cli2 "**/*.md" --fix
+    just markdownlint "--fix"
+# TODO: check if generate_readme changes readme
