@@ -4,24 +4,54 @@ from typing import TypeVar, overload
 from remedapy.decorator import make_data_last
 
 T = TypeVar('T')
-U = TypeVar('U')
+Acc = TypeVar('Acc')
 
 
 @overload
-def fold(data: Iterable[T], callbackfn: Callable[[U, T], U], initial_value: U, /) -> U: ...
+def fold(data: Iterable[T], callbackfn: Callable[[Acc, T], Acc], initial_value: Acc, /) -> Acc: ...
 
 
 @overload
-def fold(callbackfn: Callable[[U, T], U], initial_value: U, /) -> Callable[[Iterable[T]], U]: ...
+def fold(callbackfn: Callable[[Acc, T], Acc], initial_value: Acc, /) -> Callable[[Iterable[T]], Acc]: ...
 
 
 @make_data_last
 def fold(
-    data: Iterable[T],
-    callbackfn: Callable[[U, T], U],
-    initial_value: U,
+    iterable: Iterable[T],
+    callbackfn: Callable[[Acc, T], Acc],
+    initial_value: Acc,
     /,
-) -> U:
-    for item in data:
+) -> Acc:
+    """
+    Applies the given function to each element of the iterable in order passing previous result to the function.
+
+    Parameters
+    ----------
+    iterable: Iterable[T]
+        The iterable (positional-only).
+    callbackfn: Callable[[Acc, T], Acc]
+        The reducer function (positional-only).
+    initial_value: Acc
+        The initial value (positional-only).
+
+    Returns
+    -------
+    result: Acc
+        The reduced value.
+
+    Examples
+    --------
+    Data first:
+    >>> R.fold([1, 2, 3, 4, 5], lambda a, x: a + x, 100)
+    115
+
+    Data last:
+    >>> R.fold(R.add, 100)([1, 2, 3, 4, 5])
+    115
+    >>> R.pipe([1, 2, 3, 4, 5], R.fold(R.add, 100))
+    115
+
+    """
+    for item in iterable:
         initial_value = callbackfn(initial_value, item)
     return initial_value

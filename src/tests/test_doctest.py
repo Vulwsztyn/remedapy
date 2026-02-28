@@ -6,7 +6,6 @@ import pytest
 import remedapy as R
 
 NOT_DOCSTRINGED = {
-    'fold',
     'for_each_dict',
     'index_by',
     'is_proper_subset',
@@ -29,7 +28,6 @@ NOT_DOCSTRINGED = {
     'pipe',
     'piped',
     'rank_by',
-    'reduce',
     'sorted_index',
     'sorted_index_by',
     'sorted_index_with',
