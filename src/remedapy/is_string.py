@@ -19,6 +19,8 @@ def is_string(value: Any, /) -> TypeGuard[str]:
     """
     A function that checks if the passed parameter is a string and narrows its type accordingly.
 
+    Alias to `isinstance(value, str).`
+
     Parameters
     ----------
     value: Any
