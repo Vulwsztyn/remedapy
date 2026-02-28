@@ -6,7 +6,6 @@ import pytest
 import remedapy as R
 
 NOT_DOCSTRINGED = {
-    'flat_map',
     'fold',
     'for_each',
     'for_each_dict',
