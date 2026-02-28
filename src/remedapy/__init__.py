@@ -59,8 +59,6 @@ from .is_list import is_list
 from .is_none import is_none
 from .is_number import is_number
 from .is_odd import is_odd
-from .is_proper_subset import is_proper_subset
-from .is_proper_superset import is_proper_superset
 from .is_sequence import is_sequence
 from .is_sized import is_sized
 from .is_string import is_string
@@ -215,8 +213,6 @@ __all__ = [
     'is_none',
     'is_number',
     'is_odd',
-    'is_proper_subset',
-    'is_proper_superset',
     'is_sequence',
     'is_sized',
     'is_string',

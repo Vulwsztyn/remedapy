@@ -8,12 +8,8 @@ import remedapy as R
 NOT_DOCSTRINGED = {
     'for_each_dict',
     'index_by',
-    'is_proper_subset',
-    'is_proper_superset',
     'is_sequence',
     'is_sized',
-    'is_subset',
-    'is_superset',
     'map',
     'map_to_obj',
     'map_values',
