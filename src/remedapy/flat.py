@@ -42,8 +42,38 @@ def flat_with_depth(it: NestedList[T], /, *, depth: int) -> Iterable[T] | Nested
 
 
 @make_data_last
-def flat(it: NestedList[T], /, *, depth: int | None = None) -> Iterable[T] | NestedList[T]:
+def flat(iterable: NestedList[T], /, *, depth: int | None = None) -> Iterable[T] | NestedList[T]:
+    """
+    Yields elements for the iterable and sub-iterables up to the specified depth.
+
+    Parameters
+    ----------
+    iterable: NestedList[T]
+        The iterable to flatten (positional-only).
+    depth: int | None
+        The depth to flatten to. If None, flattens infinitely (keyword-only).
+
+    Yields
+    ------
+    T
+        The flattened elements.
+
+    Examples
+    --------
+    Data first:
+    >>> list(R.flat([[1, 2], [3, 4], [5], [[6]]]))
+    [1, 2, 3, 4, 5, 6]
+    >>> list(R.flat([[[1]], [[[2]]]], depth=2))
+    [1, [2]]
+
+    Data last:
+    >>> R.pipe([[1, 2], [3, 4], [5], [[6]]], R.flat(), list)
+    [1, 2, 3, 4, 5, 6]
+    >>> R.pipe([[[1]], [[[2]]]], R.flat(depth=2), list)
+    [1, [2]]
+
+    """
     if depth is None:
-        yield from flat_infinite(it)
+        yield from flat_infinite(iterable)
     else:
-        yield from flat_with_depth(it, depth=depth)
+        yield from flat_with_depth(iterable, depth=depth)
