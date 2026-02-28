@@ -14,6 +14,7 @@ def is_number() -> Callable[[Any], TypeGuard[int | float]]: ...
 def is_number(data: Any, /) -> TypeGuard[int | float]: ...
 
 
+# TODO: strict
 @make_data_last
 def is_number(value: Any, /) -> TypeGuard[int | float]:
     """

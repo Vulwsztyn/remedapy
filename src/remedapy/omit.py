@@ -40,16 +40,12 @@ def omit(data: dict[Key, T], keys: Collection[Key], /) -> dict[Key, T]:
     Examples
     --------
     Data first:
-    >>> list(R.keys(['x', 'y', 'z']))
-    ['0', '1', '2']
-    >>> list(R.keys({'a': 'x', 'b': 'y', '5': 'z'}))
-    ['a', 'b', '5']
+    >>> R.omit({'a': 1, 'b': 2, 'c': 3, 'd': 4}, ['a', 'd'])
+    {'b': 2, 'c': 3}
 
     Data last:
-    >>> R.pipe(['x', 'y', 'z'], R.keys(), list)
-    ['0', '1', '2']
-    >>> R.pipe({'a': 'x', 'b': 'y', '5': 'z'}, R.keys(), list)
-    ['a', 'b', '5']
+    >>> R.pipe({'a': 1, 'b': 2, 'c': 3, 'd': 4}, R.omit(['a', 'd']))
+    {'b': 2, 'c': 3}
 
     """
     return {k: v for k, v in data.items() if k not in keys}
