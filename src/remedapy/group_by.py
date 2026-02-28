@@ -49,6 +49,7 @@ def group_by(iterable: Iterable[T], function: Callable[[T], K | None], /) -> dic
     See Also
     --------
     group_by_prop
+    index_by
 
     Examples
     --------

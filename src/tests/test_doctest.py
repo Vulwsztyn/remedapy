@@ -6,7 +6,6 @@ import pytest
 import remedapy as R
 
 NOT_DOCSTRINGED = {
-    'index_by',
     'map',
     'map_to_obj',
     'map_values',
