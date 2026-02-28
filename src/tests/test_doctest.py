@@ -7,7 +7,6 @@ import remedapy as R
 
 NOT_DOCSTRINGED = {
     'fold',
-    'for_each',
     'for_each_dict',
     'index_by',
     'is_proper_subset',
