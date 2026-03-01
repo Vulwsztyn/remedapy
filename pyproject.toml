@@ -1,8 +1,12 @@
 [project]
 name = "remedapy"
-version = "1.0.0"
+version = "1.0.1"
 description = "Data-first and data-last utility library for python. A port of Remeda.js."
 readme = "README.md"
+license = { file = "LICENSE" }
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+]
 authors = [
     { name = "Artur Mostowski", email = "artur.mostowski@protonmail.com" }
 ]
