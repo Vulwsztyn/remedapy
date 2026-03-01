@@ -1,6 +1,6 @@
 # Remedapy
 
-Data-first and data-last library for python.
+Data-first and data-last utility library for python.
 
 A port of [Remeda.js](https://github.com/remeda/remeda).
 
@@ -27,6 +27,8 @@ uv add remedapy # uv
 ### Usage
 
 ```python
+import remedapy as R
+
 R.pipe(
     [1, 2, 2, 3, 3, 4, 5, 6],
     R.for_each(print),

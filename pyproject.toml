@@ -1,7 +1,7 @@
 [project]
 name = "remedapy"
 version = "1.0.0"
-description = "Add your description here"
+description = "Data-first and data-last utility library for python. A port of Remeda.js."
 readme = "README.md"
 authors = [
     { name = "Artur Mostowski", email = "artur.mostowski@protonmail.com" }
@@ -37,6 +37,10 @@ url = "https://test.pypi.org/simple/"
 publish-url = "https://test.pypi.org/legacy/"
 explicit = true
 
+[project.urls]
+Repository = "https://codeberg.org/Vulwsztyn/remedapy"
+Homepage = "https://codeberg.org/Vulwsztyn/remedapy"
+Issues = "https://codeberg.org/Vulwsztyn/remedapy/issues"
 
 [tool.pyright]
 typeCheckingMode = "strict"

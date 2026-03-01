@@ -10,7 +10,7 @@ build:
     rm -fr dist && uv build
 
 tag:
-    git tag $(uv version | tail -n 1 | cut -d " " -f2) 
+    git tag $(uv version | tail -n 1 | cut -d " " -f2)
 
 publish: check build tag
     uv publish --index testpypi

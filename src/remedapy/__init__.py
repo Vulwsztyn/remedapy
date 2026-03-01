@@ -1,3 +1,5 @@
+from importlib.metadata import PackageNotFoundError, version
+
 from .add import add
 from .all_pass import all_pass
 from .any_pass import any_pass
@@ -150,6 +152,11 @@ from .values import values
 from .when import when
 from .zip import zip
 from .zip_with import zip_with
+
+try:
+    __version__ = version('remedapy')
+except PackageNotFoundError:  # pragma: no cover
+    __version__ = '0.0.0'
 
 __all__ = [
     'add',
